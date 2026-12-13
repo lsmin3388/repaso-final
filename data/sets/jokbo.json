@@ -1,0 +1,597 @@
+{
+ "title": "에타 족보 기출",
+ "description": "에타 후기 39개에 적힌 실제 시험 문제 그대로 (2018-2 ~ 2026-1)",
+ "icon": "⭐",
+ "color": "red",
+ "order": 10,
+ "groups": [
+  {
+   "id": "g1",
+   "name": "시간 쓰기·질답",
+   "inst": "다음을 스페인어로 쓰시오. (시간 표현)",
+   "tip": "1시만 Es la una, 나머지는 Son las. 15분 = y cuarto = y quince, 30분 = y media = y treinta, 45분 = menos cuarto(다음 시) = y cuarenta y cinco. \"~시에\" = a las. 수업·행사의 시각은 es a las."
+  },
+  {
+   "id": "g2",
+   "name": "날짜·요일·날씨",
+   "inst": "다음을 스페인어로 쓰시오. (날짜·요일·날씨)",
+   "tip": "요일만 말할 땐 관사 X (Hoy es miércoles). \"~요일에\"는 el miércoles. 날짜 = (el) 숫자 de 월. 날씨: hace frío/calor/viento/buen tiempo, 맑다·흐리다는 está despejado/nublado."
+  },
+  {
+   "id": "g3",
+   "name": "작문 — 여러 학기 반복",
+   "inst": "다음 문장을 스페인어로 작문하시오.",
+   "tip": "지각동사: oír/ver + 원형 + a 사람. 사역: hacer + 원형 + a 사람. 전치격 sin mí(강세). gustar는 좋아하는 대상이 복수면 gustan. 사람 목적어 앞엔 a. \"~할 줄 안다\"는 saber + 원형."
+  },
+  {
+   "id": "g4",
+   "name": "감탄문으로 바꾸기",
+   "inst": "다음 문장을 감탄문으로 바꾸시오.",
+   "tip": "muy + 형용사/부사 → ¡Qué 형용사/부사 + 동사 + 주어! / mucho(-a, -os, -as) + 명사 → ¡Cuánto(-a, -os, -as) 명사 + 동사! (gente는 여성 → cuánta) / 동사 + muy bien → ¡Cómo 동사 + 주어! 강세(qué, cuánta, cómo)와 ¡ ! 꼭."
+  },
+  {
+   "id": "g5",
+   "name": "틀린 곳 고치기·빈칸",
+   "inst": "틀린 부분을 고치거나 빈칸을 채우시오.",
+   "tip": "conocer + a + 사람(de X). 사역 hacer 뒤 동사는 원형 그대로. 주어에 맞게 동사 변화(ella abre)."
+  }
+ ],
+ "items": [
+  {
+   "id": "q1",
+   "group": "g1",
+   "q": "지금 몇 시야? → 10시 5분으로 대답",
+   "a": [
+    [
+     "Son las diez y cinco.",
+     "Ahora son las diez y cinco."
+    ]
+   ],
+   "star": "25겨울",
+   "note": "질문: ¿Qué hora es (ahora)? 답은 문장 전체로."
+  },
+  {
+   "id": "q2",
+   "group": "g1",
+   "q": "우리의 수업은 4시 15분이다. (15분은 두 가지 표현 다 쓰기)",
+   "a": [
+    [
+     "Nuestra clase es a las cuatro y cuarto."
+    ],
+    [
+     "Nuestra clase es a las cuatro y quince."
+    ]
+   ],
+   "star": "25-1 · 25-2 · 26-1",
+   "note": "수업·행사가 \"~시에 있다\"는 es a las. 15분 = y cuarto = y quince."
+  },
+  {
+   "id": "q3",
+   "group": "g1",
+   "q": "지금은 3시 15분 입니다. (두 가지 표현)",
+   "a": [
+    [
+     "Son las tres y cuarto.",
+     "Ahora son las tres y cuarto."
+    ],
+    [
+     "Son las tres y quince.",
+     "Ahora son las tres y quince."
+    ]
+   ],
+   "star": "23-1 · 25-2 · 26-1"
+  },
+  {
+   "id": "q4",
+   "group": "g1",
+   "q": "지금은 오후 4시 17분 입니다.",
+   "a": [
+    [
+     "Son las cuatro y diecisiete de la tarde.",
+     "Ahora son las cuatro y diecisiete de la tarde."
+    ]
+   ],
+   "star": "23-1"
+  },
+  {
+   "id": "q5",
+   "group": "g2",
+   "q": "오늘은 수요일이다.",
+   "a": [
+    [
+     "Hoy es miércoles."
+    ]
+   ],
+   "star": "24-2 · 25겨울",
+   "note": "요일 앞 관사 X. miércoles 강세."
+  },
+  {
+   "id": "q6",
+   "group": "g2",
+   "q": "오늘은 8월 15일이다.",
+   "a": [
+    [
+     "Hoy es quince de agosto.",
+     "Hoy es el quince de agosto.",
+     "Estamos a quince de agosto."
+    ]
+   ],
+   "star": "25겨울"
+  },
+  {
+   "id": "q7",
+   "group": "g2",
+   "q": "오늘은 4월 30일 입니다.",
+   "a": [
+    [
+     "Hoy es treinta de abril.",
+     "Hoy es el treinta de abril.",
+     "Estamos a treinta de abril."
+    ]
+   ],
+   "star": "23-1"
+  },
+  {
+   "id": "q8",
+   "group": "g2",
+   "q": "지금 날이 맑고 춥다.",
+   "a": [
+    [
+     "Está despejado y hace frío.",
+     "Ahora está despejado y hace frío.",
+     "Hace frío y está despejado.",
+     "Ahora hace frío y está despejado."
+    ]
+   ],
+   "star": "25겨울 · 26-1",
+   "note": "맑다 = está despejado(estar), 춥다 = hace frío(hacer)."
+  },
+  {
+   "id": "q9",
+   "group": "g2",
+   "q": "날씨가 춥습니다. 그리고 바람이 붑니다.",
+   "a": [
+    [
+     "Hace frío. Y hace viento.",
+     "Hace frío y hace viento.",
+     "Hace frío y viento."
+    ]
+   ],
+   "star": "23-1"
+  },
+  {
+   "id": "q10",
+   "group": "g2",
+   "q": "내 멕시코 친구는 도서관에 10월 30일 금요일 오후 8시 45분에 도착할 예정이다.",
+   "a": [
+    [
+     "Mi amigo mexicano va a llegar a la biblioteca el viernes treinta de octubre a las ocho y cuarenta y cinco de la tarde",
+     "Mi amigo mexicano va a llegar a la biblioteca el viernes treinta de octubre a las ocho y cuarenta y cinco de la noche",
+     "Mi amigo mexicano va a llegar a la biblioteca el viernes treinta de octubre a las nueve menos cuarto de la tarde",
+     "Mi amigo mexicano va a llegar a la biblioteca el viernes treinta de octubre a las nueve menos cuarto de la noche",
+     "Mi amigo mexicano va a llegar a la biblioteca el viernes, treinta de octubre, a las ocho y cuarenta y cinco de la tarde",
+     "Mi amigo mexicano va a llegar a la biblioteca el viernes, treinta de octubre, a las ocho y cuarenta y cinco de la noche",
+     "Mi amigo mexicano va a llegar a la biblioteca el viernes, treinta de octubre, a las nueve menos cuarto de la tarde",
+     "Mi amigo mexicano va a llegar a la biblioteca el viernes, treinta de octubre, a las nueve menos cuarto de la noche"
+    ]
+   ],
+   "star": "25겨울",
+   "ko": "작문 + 해석 문제",
+   "note": "~할 예정 = ir a + 원형. 순서: el 요일 + 날짜 de 월 + a las 시 + de la tarde/noche."
+  },
+  {
+   "id": "q11",
+   "group": "g2",
+   "q": "나는 4월 10일 금요일 오후 5시에 식당에 갈 예정이다.",
+   "a": [
+    [
+     "Voy a ir al restaurante el viernes diez de abril a las cinco de la tarde.",
+     "Voy a ir a un restaurante el viernes diez de abril a las cinco de la tarde.",
+     "Yo voy a ir al restaurante el viernes diez de abril a las cinco de la tarde.",
+     "Yo voy a ir a un restaurante el viernes diez de abril a las cinco de la tarde."
+    ]
+   ],
+   "star": "25-1"
+  },
+  {
+   "id": "q12",
+   "group": "g3",
+   "q": "우리 부모님은 마르타가 노래하는 것을 듣는다.",
+   "a": [
+    [
+     "Mis padres oyen cantar a Marta.",
+     "Mis padres oyen a Marta cantar."
+    ]
+   ],
+   "star": "20-2 · 22-1 · 22-2",
+   "note": "oír 변화: oigo, oyes, oye, oímos, oís, oyen. 교재 p.85 Oigo cantar a Marta."
+  },
+  {
+   "id": "q13",
+   "group": "g3",
+   "q": "나는 마리아가 노래하는 것을 듣는다.",
+   "a": [
+    [
+     "Oigo cantar a María.",
+     "Oigo a María cantar.",
+     "Yo oigo cantar a María.",
+     "Yo oigo a María cantar."
+    ]
+   ],
+   "star": "26-1",
+   "note": "교재 p.130 Oigo cantar a María."
+  },
+  {
+   "id": "q14",
+   "group": "g3",
+   "q": "나의 부모님은 나 없이 아침식사를 한다.",
+   "a": [
+    [
+     "Mis padres desayunan sin mí."
+    ]
+   ],
+   "star": "23-1 · 23겨울",
+   "note": "sin mí — mí 강세!"
+  },
+  {
+   "id": "q15",
+   "group": "g3",
+   "q": "우리 가족은 나 없이 아침식사를 한다.",
+   "a": [
+    [
+     "Mi familia desayuna sin mí."
+    ]
+   ],
+   "star": "23-2",
+   "note": "familia는 단수 → desayuna. 교재 p.105 작문 5)"
+  },
+  {
+   "id": "q16",
+   "group": "g3",
+   "q": "우리 가족들은 나 빼고 여행을 갈 것이다.",
+   "a": [
+    [
+     "Mi familia va a viajar sin mí.",
+     "Mi familia va a ir de viaje sin mí."
+    ]
+   ],
+   "star": "24겨울"
+  },
+  {
+   "id": "q17",
+   "group": "g3",
+   "q": "내 동생과 나는 책들을 좋아한다. (gustar 사용)",
+   "a": [
+    [
+     "A mi hermano y a mí nos gustan los libros."
+    ]
+   ],
+   "star": "22-2 · 23-1 · 24-2 · 25-1",
+   "note": "\"동생과 나\" = nosotros → nos. 책들(복수) → gustan. a mí 강세."
+  },
+  {
+   "id": "q18",
+   "group": "g3",
+   "q": "그 웨이터는 아침마다 문을 연다.",
+   "a": [
+    [
+     "Ese camarero abre la puerta cada mañana.",
+     "Ese camarero abre la puerta todas las mañanas.",
+     "El camarero abre la puerta cada mañana.",
+     "El camarero abre la puerta todas las mañanas.",
+     "Aquel camarero abre la puerta cada mañana.",
+     "Aquel camarero abre la puerta todas las mañanas."
+    ]
+   ],
+   "star": "26-1",
+   "note": "cada mañana = todas las mañanas. 교재 p.91 3번 7)"
+  },
+  {
+   "id": "q19",
+   "group": "g3",
+   "q": "그 웨이터는 아침 9시에 문을 열어야 합니다.",
+   "a": [
+    [
+     "El camarero tiene que abrir la puerta a las nueve de la mañana.",
+     "Ese camarero tiene que abrir la puerta a las nueve de la mañana.",
+     "Aquel camarero tiene que abrir la puerta a las nueve de la mañana."
+    ]
+   ],
+   "star": "23-1",
+   "note": "tener que + 원형. abrir는 원형 그대로."
+  },
+  {
+   "id": "q20",
+   "group": "g3",
+   "q": "나의 멕시코 친구는 수요일에 학교에 도착한다.",
+   "a": [
+    [
+     "Mi amigo mexicano llega a la escuela el miércoles.",
+     "Mi amigo mexicano llega el miércoles a la escuela."
+    ]
+   ],
+   "star": "23-1",
+   "note": "\"수요일에\" = el miércoles. 교재 p.116 (9) Mi amigo chileno llega a Corea el miércoles."
+  },
+  {
+   "id": "q21",
+   "group": "g3",
+   "q": "내 친구는 수요일에 도착한다.",
+   "a": [
+    [
+     "Mi amigo llega el miércoles."
+    ]
+   ],
+   "star": "22-1"
+  },
+  {
+   "id": "q22",
+   "group": "g3",
+   "q": "나는 영어를 할 수 있다. (poder 쓰지 말 것)",
+   "a": [
+    [
+     "Sé hablar inglés.",
+     "Yo sé hablar inglés."
+    ]
+   ],
+   "star": "23-2 · 24겨울 · 24-2",
+   "note": "saber + 원형 = ~할 줄 안다. 1인칭 sé 강세(se와 구별)."
+  },
+  {
+   "id": "q23",
+   "group": "g3",
+   "q": "페드로는 스페인어를 할 수 있다. (saber 활용)",
+   "a": [
+    [
+     "Pedro sabe hablar español."
+    ]
+   ],
+   "star": "25-1"
+  },
+  {
+   "id": "q24",
+   "group": "g3",
+   "q": "오늘밤 당신들은 시내에 놀러갈 예정입니다.",
+   "a": [
+    [
+     "Esta noche ustedes van a ir de copas en el centro.",
+     "Esta noche ustedes van a ir de tapas en el centro.",
+     "Ustedes van a ir de copas en el centro esta noche.",
+     "Ustedes van a ir de tapas en el centro esta noche."
+    ]
+   ],
+   "star": "23-1",
+   "note": "교재 p.84 Esta noche vamos a ir de copas (tapas) en el centro."
+  },
+  {
+   "id": "q25",
+   "group": "g3",
+   "q": "오늘 밤 나는 시내로 놀러 간다.",
+   "a": [
+    [
+     "Esta noche voy de copas en el centro.",
+     "Esta noche voy de copas al centro.",
+     "Esta noche voy de tapas en el centro.",
+     "Esta noche voy de tapas al centro.",
+     "Esta noche voy a ir de copas en el centro.",
+     "Esta noche voy a ir de copas al centro.",
+     "Esta noche voy a ir de tapas en el centro.",
+     "Esta noche voy a ir de tapas al centro.",
+     "Esta noche yo voy de copas en el centro.",
+     "Esta noche yo voy de copas al centro.",
+     "Esta noche yo voy de tapas en el centro.",
+     "Esta noche yo voy de tapas al centro.",
+     "Esta noche yo voy a ir de copas en el centro.",
+     "Esta noche yo voy a ir de copas al centro.",
+     "Esta noche yo voy a ir de tapas en el centro.",
+     "Esta noche yo voy a ir de tapas al centro."
+    ]
+   ],
+   "star": "23-2",
+   "note": "ir de copas / ir de tapas = 놀러 가다(한잔하러). 23-2 후기: \"ir de~ 뭐 있는지 알아 두세요\""
+  },
+  {
+   "id": "q26",
+   "group": "g3",
+   "q": "이사벨은 손님들을 모른다.",
+   "a": [
+    [
+     "Isabel no conoce a los invitados.",
+     "Isabel no conoce a los clientes."
+    ]
+   ],
+   "star": "23-1",
+   "note": "사람 목적어 → conocer + a. 교재 p.133 7) Vosotros no conocéis a los invitados."
+  },
+  {
+   "id": "q27",
+   "group": "g3",
+   "q": "난 저 멕시코 여학생을 알아.",
+   "a": [
+    [
+     "Conozco a aquella estudiante mexicana.",
+     "Conozco a aquella alumna mexicana.",
+     "Conozco a aquella chica mexicana.",
+     "Yo conozco a aquella estudiante mexicana.",
+     "Yo conozco a aquella alumna mexicana.",
+     "Yo conozco a aquella chica mexicana."
+    ]
+   ],
+   "star": "22-1",
+   "note": "conocer 1인칭 conozco. \"저\" = aquella."
+  },
+  {
+   "id": "q28",
+   "group": "g3",
+   "q": "교수님들이 학생들에게 공부를 시킨다.",
+   "a": [
+    [
+     "Los profesores hacen estudiar a los estudiantes.",
+     "Los profesores hacen estudiar a los alumnos."
+    ]
+   ],
+   "star": "22-1",
+   "note": "사역: hacer + 원형 + a 사람. 교재 p.84"
+  },
+  {
+   "id": "q29",
+   "group": "g3",
+   "q": "Juan은 아무것도 가지고 있지 않다.",
+   "a": [
+    [
+     "Juan no tiene nada."
+    ]
+   ],
+   "star": "23-1",
+   "note": "no + 동사 + nada (이중 부정)."
+  },
+  {
+   "id": "q30",
+   "group": "g3",
+   "q": "나는 스페인어 공부를 해야 한다.",
+   "a": [
+    [
+     "Tengo que estudiar español.",
+     "Yo tengo que estudiar español."
+    ]
+   ],
+   "star": "23-1"
+  },
+  {
+   "id": "q31",
+   "group": "g3",
+   "q": "우리는 공부해야 한다.",
+   "a": [
+    [
+     "Tenemos que estudiar.",
+     "Nosotros tenemos que estudiar."
+    ]
+   ],
+   "star": "24-2"
+  },
+  {
+   "id": "q32",
+   "group": "g3",
+   "q": "전치사 작문: 한국식으로",
+   "a": [
+    "a la coreana"
+   ],
+   "star": "23-1",
+   "note": "23-1 후기 1건. 교재 p.119~120(사진 없음)에서 확인하세요."
+  },
+  {
+   "id": "q33",
+   "group": "g3",
+   "q": "전치사 작문: 보통",
+   "a": [
+    "por lo general"
+   ],
+   "star": "23-1",
+   "note": "23-1 후기 1건. 교재 p.119~120(사진 없음)에서 확인하세요."
+  },
+  {
+   "id": "q34",
+   "group": "g3",
+   "q": "전치사 작문: 대구로",
+   "a": [
+    "a Daegu"
+   ],
+   "star": "23-1",
+   "note": "23-1 후기 1건. 교재 p.119~120(사진 없음)에서 확인하세요."
+  },
+  {
+   "id": "q35",
+   "group": "g3",
+   "q": "전치사 작문: 책과 연필 사이",
+   "a": [
+    "entre el libro y el lápiz"
+   ],
+   "star": "23-1",
+   "note": "23-1 후기 1건. 교재 p.119~120(사진 없음)에서 확인하세요."
+  },
+  {
+   "id": "q36",
+   "group": "g4",
+   "q": "Marta es muy guapa.",
+   "a": [
+    "¡Qué guapa es Marta!"
+   ],
+   "star": "23-1 · 26-1",
+   "ko": "마르타는 정말 예쁘네!"
+  },
+  {
+   "id": "q37",
+   "group": "g4",
+   "q": "Hay mucha gente.",
+   "a": [
+    "¡Cuánta gente hay!"
+   ],
+   "star": "19-1 · 23-1 · 26-1",
+   "ko": "정말 사람이 많네!",
+   "note": "gente는 여성명사 → cuánta."
+  },
+  {
+   "id": "q38",
+   "group": "g4",
+   "q": "Teresa canta muy bien.",
+   "a": [
+    [
+     "¡Cómo canta Teresa!",
+     "¡Qué bien canta Teresa!"
+    ]
+   ],
+   "star": "23-1 · 26-1",
+   "ko": "테레사는 정말 노래를 잘 부르는구나!",
+   "note": "23-1: muy bien → cómo 감탄문."
+  },
+  {
+   "id": "q39",
+   "group": "g4",
+   "q": "Pilar habla muy bien el coreano.",
+   "a": [
+    [
+     "¡Qué bien habla Pilar el coreano!",
+     "¡Cómo habla Pilar el coreano!"
+    ]
+   ],
+   "star": "26-1",
+   "ko": "필라르는 정말 한국어를 잘하는구나!"
+  },
+  {
+   "id": "q40",
+   "group": "g5",
+   "q": "Yo conozco de Juan. (틀린 곳을 고쳐 다시 쓰시오)",
+   "a": [
+    [
+     "Conozco a Juan.",
+     "Yo conozco a Juan."
+    ]
+   ],
+   "star": "24-2 · 25-2 · 25겨울",
+   "ko": "나는 후안을 안다.",
+   "note": "conocer 뒤 사람 → a (de X)."
+  },
+  {
+   "id": "q41",
+   "group": "g5",
+   "q": "Ella ___ (abrir) la puerta.",
+   "a": [
+    "abre"
+   ],
+   "star": "25겨울",
+   "ko": "그녀는 문을 연다.",
+   "note": "25겨울: \"ella abrir → ella abre\" 올바른 동사 형태로 고치기."
+  },
+  {
+   "id": "q42",
+   "group": "g5",
+   "q": "Mi mamá le hace ___ (limpiar) su cuarto a mi hermano.",
+   "a": [
+    "limpiar"
+   ],
+   "star": "24-2",
+   "ko": "엄마는 내 동생에게 그의 방을 청소하게 시킨다.",
+   "note": "사역 hacer 뒤는 원형 그대로. 후기의 su cuadro는 su cuarto(방)의 오타. 교재 p.84 La madre hace limpiar su cuarto a la hija."
+  }
+ ]
+}

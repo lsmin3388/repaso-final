@@ -1,0 +1,633 @@
+{
+  "title": "L6 연습문제",
+  "description": "전치격 인칭대명사 · 직·간접 목적대명사 · 부정어 (p.103~106)",
+  "icon": "📘",
+  "color": "blue",
+  "order": 30,
+  "groups": [
+    {
+      "id": "g1",
+      "name": "p.103 1번 · 전치격·목적대명사 빈칸",
+      "inst": "빈칸에 알맞은 전치격 인칭대명사 및 직·간접 목적격 대명사를 쓰시오.",
+      "tip": "전치사 뒤에는 mí·ti(나머지는 주격과 같음)를 쓰고, mí에는 강세가 붙는다. 목적대명사는 활용된 동사 바로 앞에 간접→직접 순서로 두며, 3인칭끼리 만나면 le·les가 se로 바뀐다(se lo). 동사원형 뒤에 붙이면 강세를 표시한다(comprárselo)."
+    },
+    {
+      "id": "g2",
+      "name": "p.104 2번 · 목적어 → 대명사",
+      "inst": "다음 문장에서 목적어에 해당하는 단어를 대명사로 바꾸어 문장을 다시 쓰시오.",
+      "tip": "직접목적어의 성·수를 보고 lo·la·los·las로 바꾼다(el agua, el hacha는 여성 → la). 간접 le·les + 직접 lo·la가 만나면 se lo·se la가 되고, 동사원형이 있으면 앞에 두거나 원형 뒤에 붙여 강세를 찍는다(Marta te lo quiere dar. = Marta quiere dártelo.)."
+    },
+    {
+      "id": "g3",
+      "name": "p.105 3번 · 부정어 빈칸",
+      "inst": "빈칸에 알맞은 부정어를 쓰시오.",
+      "tip": "algo↔nada, siempre↔nunca(jamás), también↔tampoco, o~o↔ni~ni, con↔sin. 부정어가 동사 뒤에 오면 동사 앞에 no가 필요하고, 부정문에 \"~도 역시 아니다\"는 tampoco를 쓴다."
+    },
+    {
+      "id": "g4",
+      "name": "p.105~106 4번 · 작문",
+      "inst": "다음 문장을 스페인어로 작문하시오.",
+      "tip": "3인칭 간접목적어는 le·les와 \"a + 사람\"을 함께 쓰는 것이 보통이다(Tú le mandas un regalo a tu hermana.). 전치사 뒤 인칭대명사는 mí·ti, con과는 conmigo·contigo가 되고, 부정어(nunca, tampoco, apenas)가 동사 앞에 오면 no를 생략한다."
+    }
+  ],
+  "items": [
+    {
+      "id": "q1",
+      "group": "g1",
+      "no": "1",
+      "q": "¿Quieres tomar un café con leche?\nNo, no gracias. No ___ quiero ahora.",
+      "a": [
+        "lo"
+      ],
+      "ko": "카페라테 마실래? — 아니, 괜찮아. 지금은 그거 안 마실래."
+    },
+    {
+      "id": "q2",
+      "group": "g1",
+      "no": "2",
+      "q": "¿De quién hablan ellas? ¿De mí?\nNo. Ellas no hablan de ___ sino de Juan.",
+      "a": [
+        "ti"
+      ],
+      "ko": "그녀들은 누구에 대해 말하니? 나에 대해? — 아니. 너가 아니라 후안에 대해 말해.",
+      "star": "26-1",
+      "note": "no A sino B = A가 아니라 B. 전치사 de 뒤 2인칭 단수는 ti(강세 없음)."
+    },
+    {
+      "id": "q3",
+      "group": "g1",
+      "no": "3",
+      "q": "¿Por qué no vas a invitarla a ella?\nCreo que ella no me quiere a ___.",
+      "a": [
+        "mí"
+      ],
+      "ko": "왜 그녀를 초대하지 않을 거야? — 그녀는 나를 좋아하지 않는 것 같아.",
+      "note": "me를 강조하는 a mí. 소유형용사 mi와 구별해 강세를 찍는다."
+    },
+    {
+      "id": "q4",
+      "group": "g1",
+      "no": "4",
+      "q": "¿Le dejas tu coche a tu hermano?\nSí, ___ ___ dejo.",
+      "a": [
+        "se",
+        "lo"
+      ],
+      "ko": "네 차를 동생에게 빌려주니? — 응, 그에게 그것을 빌려줘.",
+      "note": "le + lo → se lo"
+    },
+    {
+      "id": "q5",
+      "group": "g1",
+      "no": "5",
+      "q": "¿Qué quieres; carne o pescado?\nQuiero carne. yo ___ como cada dos días.",
+      "a": [
+        "la"
+      ],
+      "ko": "뭐 원해, 고기 아니면 생선? — 고기. 나는 그걸 이틀에 한 번 먹어.",
+      "note": "carne(여성) → la"
+    },
+    {
+      "id": "q6",
+      "group": "g1",
+      "no": "6",
+      "q": "¿Les quieres comprar un sofá a tus padres?\nSí, la próxima semana voy a comprár___.",
+      "a": [
+        "selo"
+      ],
+      "ko": "부모님께 소파를 사 드리고 싶니? — 응, 다음 주에 사 드릴 거야.",
+      "star": "26-1",
+      "note": "les + lo → se lo, 원형 뒤에 붙여 comprárselo (강세 표시)."
+    },
+    {
+      "id": "q7",
+      "group": "g1",
+      "no": "7",
+      "q": "¿Cuándo me vas a decir la verdad?\nNo ___ ___ voy a decir.",
+      "a": [
+        "te",
+        "la"
+      ],
+      "ko": "언제 나에게 진실을 말할 거니? — 너에게 그것을 말하지 않을 거야."
+    },
+    {
+      "id": "q8",
+      "group": "g1",
+      "no": "8",
+      "q": "¿Haces ejercicio?\n___ hago todos los días.",
+      "a": [
+        "Lo"
+      ],
+      "ko": "운동하니? — 매일 해."
+    },
+    {
+      "id": "q9",
+      "group": "g1",
+      "no": "9",
+      "q": "¿Cuál silla quieres? ¿Quieres esta?\nSí, ___ quiero. La que está en tu lado.",
+      "a": [
+        "la"
+      ],
+      "ko": "어느 의자를 원해? 이거? — 응, 그거 원해. 네 옆에 있는 거."
+    },
+    {
+      "id": "q10",
+      "group": "g1",
+      "no": "10",
+      "q": "¿Me puede enseñar esta corbata?\nEn seguida ___ ___ enseño.",
+      "a": [
+        [
+          "se",
+          "te"
+        ],
+        "la"
+      ],
+      "ko": "이 넥타이 보여 주실 수 있어요? — 바로 보여 드릴게요.",
+      "note": "le(당신에게) + la(corbata) → se la. 정답지는 se / te 둘 다 인정."
+    },
+    {
+      "id": "q11",
+      "group": "g2",
+      "no": "1)",
+      "q": "El profesor López explica la tercera lección.",
+      "a": [
+        [
+          "El profesor López la explica."
+        ]
+      ],
+      "ko": "로페스 교수님은 제3과를 설명한다.",
+      "star": "26-1"
+    },
+    {
+      "id": "q12",
+      "group": "g2",
+      "no": "2)",
+      "q": "Mi mamá le regala una camisa a mi hermano.",
+      "a": [
+        [
+          "Mi mamá se la regala.",
+          "Mi mamá se la regala a mi hermano."
+        ]
+      ],
+      "ko": "엄마는 내 남동생에게 셔츠를 선물한다."
+    },
+    {
+      "id": "q13",
+      "group": "g2",
+      "no": "3)",
+      "q": "El cartero me entrega un paquete.",
+      "a": [
+        [
+          "El cartero me lo entrega."
+        ]
+      ],
+      "ko": "우편배달부는 나에게 소포를 전해 준다.",
+      "star": "26-1"
+    },
+    {
+      "id": "q14",
+      "group": "g2",
+      "no": "4)",
+      "q": "Marta te quiere dar un perfume.",
+      "a": [
+        [
+          "Marta te lo quiere dar.",
+          "Marta quiere dártelo."
+        ]
+      ],
+      "ko": "마르타는 너에게 향수를 주고 싶어 한다.",
+      "star": "26-1"
+    },
+    {
+      "id": "q15",
+      "group": "g2",
+      "no": "5)",
+      "q": "Juan necesita un coche automático para viajar.",
+      "a": [
+        [
+          "Juan lo necesita para viajar."
+        ]
+      ],
+      "ko": "후안은 여행하기 위해 오토매틱 차가 필요하다."
+    },
+    {
+      "id": "q16",
+      "group": "g2",
+      "no": "6)",
+      "q": "El camarero le sirve una cerveza a un cliente.",
+      "a": [
+        [
+          "El camarero se la sirve.",
+          "El camarero se la sirve a un cliente."
+        ]
+      ],
+      "ko": "웨이터는 손님에게 맥주를 내온다."
+    },
+    {
+      "id": "q17",
+      "group": "g2",
+      "no": "7)",
+      "q": "Quiero tomar agua.",
+      "a": [
+        [
+          "La quiero tomar.",
+          "Quiero tomarla."
+        ]
+      ],
+      "ko": "나는 물을 마시고 싶다.",
+      "star": "26-1",
+      "note": "agua는 여성 명사(el agua) → la"
+    },
+    {
+      "id": "q18",
+      "group": "g2",
+      "no": "8)",
+      "q": "Tú le escribes un correo a tu mejor amigo.",
+      "a": [
+        [
+          "Tú se lo escribes.",
+          "Se lo escribes.",
+          "Tú se lo escribes a tu mejor amigo.",
+          "Se lo escribes a tu mejor amigo."
+        ]
+      ],
+      "ko": "너는 가장 친한 친구에게 메일을 쓴다."
+    },
+    {
+      "id": "q19",
+      "group": "g2",
+      "no": "9)",
+      "q": "Ustedes quieren ver a Jorge esta noche.",
+      "a": [
+        [
+          "Ustedes lo quieren ver esta noche.",
+          "Ustedes quieren verlo esta noche."
+        ]
+      ],
+      "ko": "당신들은 오늘 밤 호르헤를 보고 싶어 한다."
+    },
+    {
+      "id": "q20",
+      "group": "g2",
+      "no": "10)",
+      "q": "Ella le muestra el hacha a su marido.",
+      "a": [
+        [
+          "Ella se la muestra.",
+          "Ella se la muestra a su marido."
+        ]
+      ],
+      "ko": "그녀는 남편에게 도끼를 보여 준다.",
+      "note": "hacha는 여성 명사(관사만 el) → la"
+    },
+    {
+      "id": "q21",
+      "group": "g3",
+      "no": "1)",
+      "q": "¿Quieres comer algo?\nNo, no quiero comer ___ .",
+      "a": [
+        "nada"
+      ],
+      "ko": "뭐 좀 먹을래? — 아니, 아무것도 먹고 싶지 않아."
+    },
+    {
+      "id": "q22",
+      "group": "g3",
+      "no": "2)",
+      "q": "Isabel siempre sube a la montaña todos los domingos.\nPero yo no subo ___ a la montaña.",
+      "a": [
+        [
+          "nunca",
+          "jamás"
+        ]
+      ],
+      "ko": "이사벨은 항상 일요일마다 산에 오른다. 하지만 나는 절대 산에 오르지 않는다."
+    },
+    {
+      "id": "q23",
+      "group": "g3",
+      "no": "3)",
+      "q": "Los alumnos no estudian nada de español.\nY las alumnas no lo estudian ___ .",
+      "a": [
+        "tampoco"
+      ],
+      "ko": "남학생들은 스페인어를 전혀 공부하지 않는다. 그리고 여학생들도 그것을 공부하지 않는다.",
+      "note": "부정문에 \"~도 역시 아니다\"는 tampoco (también 아님). 부록 정답지에는 문제가 \"Los alumnos no estudian español.\"로 실려 있음."
+    },
+    {
+      "id": "q24",
+      "group": "g3",
+      "no": "4)",
+      "q": "¿Cómo es el profesor?\nNo es simpático ___ alto ___ guapo.",
+      "a": [
+        "ni",
+        "ni"
+      ],
+      "ko": "교수님은 어떤 분이니? — 친절하지도, 키가 크지도, 잘생기지도 않았어."
+    },
+    {
+      "id": "q25",
+      "group": "g3",
+      "no": "5)",
+      "q": "¿Estudias con música?\nNo. Estudio ___ ella.",
+      "a": [
+        "sin"
+      ],
+      "ko": "음악 들으면서 공부하니? — 아니. 음악 없이 공부해."
+    },
+    {
+      "id": "q26",
+      "group": "g4",
+      "no": "1)",
+      "q": "나는 호세에게 한국어를 가르친다.",
+      "a": [
+        [
+          "Yo enseño a José coreano.",
+          "Yo enseño a José el coreano.",
+          "Yo le enseño a José coreano.",
+          "Yo le enseño a José el coreano.",
+          "Enseño a José coreano.",
+          "Enseño a José el coreano.",
+          "Le enseño a José coreano.",
+          "Le enseño a José el coreano.",
+          "Yo le enseño coreano a José.",
+          "Yo le enseño el coreano a José.",
+          "Yo enseño coreano a José.",
+          "Yo enseño el coreano a José.",
+          "Le enseño coreano a José.",
+          "Le enseño el coreano a José.",
+          "Enseño coreano a José.",
+          "Enseño el coreano a José."
+        ]
+      ]
+    },
+    {
+      "id": "q27",
+      "group": "g4",
+      "no": "2)",
+      "q": "그들은 그들의 낡은 차를 사촌에게 팔기를 원한다.",
+      "a": [
+        [
+          "Ellos le quieren vender su coche viejo a su primo.",
+          "Ellos quieren venderle su coche viejo a su primo.",
+          "Ellos quieren venderle su coche viejo a su prima.",
+          "Ellos quieren venderle su viejo coche a su primo.",
+          "Ellos quieren venderle su viejo coche a su prima.",
+          "Quieren venderle su coche viejo a su primo.",
+          "Quieren venderle su coche viejo a su prima.",
+          "Quieren venderle su viejo coche a su primo.",
+          "Quieren venderle su viejo coche a su prima.",
+          "Ellos le quieren vender su coche viejo a su prima.",
+          "Ellos le quieren vender su viejo coche a su primo.",
+          "Ellos le quieren vender su viejo coche a su prima.",
+          "Le quieren vender su coche viejo a su primo.",
+          "Le quieren vender su coche viejo a su prima.",
+          "Le quieren vender su viejo coche a su primo.",
+          "Le quieren vender su viejo coche a su prima.",
+          "Ellos quieren vender su coche viejo a su primo.",
+          "Ellos quieren vender su coche viejo a su prima.",
+          "Ellos quieren vender su viejo coche a su primo.",
+          "Ellos quieren vender su viejo coche a su prima.",
+          "Quieren vender su coche viejo a su primo.",
+          "Quieren vender su coche viejo a su prima.",
+          "Quieren vender su viejo coche a su primo.",
+          "Quieren vender su viejo coche a su prima.",
+          "Ellos quieren venderles su coche viejo a sus primos.",
+          "Ellos quieren venderles su viejo coche a sus primos.",
+          "Quieren venderles su coche viejo a sus primos.",
+          "Quieren venderles su viejo coche a sus primos.",
+          "Ellos les quieren vender su coche viejo a sus primos.",
+          "Ellos les quieren vender su viejo coche a sus primos.",
+          "Les quieren vender su coche viejo a sus primos.",
+          "Les quieren vender su viejo coche a sus primos."
+        ]
+      ]
+    },
+    {
+      "id": "q28",
+      "group": "g4",
+      "no": "3)",
+      "q": "너의 여자 친구가 나의 여자 친구에게 가방을 빌려준다.",
+      "a": [
+        [
+          "Tu amiga le presta un bolso a mi amiga.",
+          "Tu amiga le presta un bolso a mi novia.",
+          "Tu amiga le presta una bolsa a mi amiga.",
+          "Tu amiga le presta una bolsa a mi novia.",
+          "Tu amiga le presta una cartera a mi amiga.",
+          "Tu amiga le presta una cartera a mi novia.",
+          "Tu amiga presta un bolso a mi amiga.",
+          "Tu amiga presta un bolso a mi novia.",
+          "Tu amiga presta una bolsa a mi amiga.",
+          "Tu amiga presta una bolsa a mi novia.",
+          "Tu amiga presta una cartera a mi amiga.",
+          "Tu amiga presta una cartera a mi novia.",
+          "Tu novia le presta un bolso a mi amiga.",
+          "Tu novia le presta un bolso a mi novia.",
+          "Tu novia le presta una bolsa a mi amiga.",
+          "Tu novia le presta una bolsa a mi novia.",
+          "Tu novia le presta una cartera a mi amiga.",
+          "Tu novia le presta una cartera a mi novia.",
+          "Tu novia presta un bolso a mi amiga.",
+          "Tu novia presta un bolso a mi novia.",
+          "Tu novia presta una bolsa a mi amiga.",
+          "Tu novia presta una bolsa a mi novia.",
+          "Tu novia presta una cartera a mi amiga.",
+          "Tu novia presta una cartera a mi novia."
+        ]
+      ]
+    },
+    {
+      "id": "q29",
+      "group": "g4",
+      "no": "4)",
+      "q": "몇 명의 여학생들이 몇 명의 남학생들에게 꽃들을 선물한다.",
+      "a": [
+        [
+          "Las alumnas les regalan las flores a los alumnos.",
+          "Algunas alumnas les regalan flores a algunos alumnos.",
+          "Algunas alumnas les regalan unas flores a algunos alumnos.",
+          "Algunas alumnas regalan flores a algunos alumnos.",
+          "Algunas alumnas regalan unas flores a algunos alumnos.",
+          "Algunas estudiantes les regalan flores a algunos estudiantes.",
+          "Algunas estudiantes les regalan unas flores a algunos estudiantes.",
+          "Algunas estudiantes regalan flores a algunos estudiantes.",
+          "Algunas estudiantes regalan unas flores a algunos estudiantes."
+        ]
+      ]
+    },
+    {
+      "id": "q30",
+      "group": "g4",
+      "no": "5)",
+      "q": "우리 가족은 나 없이 아침 식사를 한다.",
+      "a": [
+        [
+          "Mi familia desayuna sin mí."
+        ]
+      ],
+      "star": "23-1 · 23-2 · 23겨울",
+      "note": "familia는 단수 → desayuna. mí 강세 필수."
+    },
+    {
+      "id": "q31",
+      "group": "g4",
+      "no": "6)",
+      "q": "당신도 역시 그 산에 오를 수 없다.",
+      "a": [
+        [
+          "Usted tampoco puede subir a esa montaña.",
+          "Usted tampoco puede subir a la montaña.",
+          "Tampoco usted puede subir a esa montaña.",
+          "Tampoco usted puede subir a la montaña.",
+          "Usted no puede subir a esa montaña tampoco.",
+          "Usted no puede subir a la montaña tampoco."
+        ]
+      ],
+      "note": "\"~할 수 없다\"이므로 poder + 원형. 부정어 tampoco가 동사 앞이면 no 생략."
+    },
+    {
+      "id": "q32",
+      "group": "g4",
+      "no": "7)",
+      "q": "나의 동료는 누군가에게 신문을 건넨다.",
+      "a": [
+        [
+          "Mi compañero le entrega el periódico a alguien.",
+          "Mi compañero le entrega un periódico a alguien.",
+          "Mi compañero entrega el periódico a alguien.",
+          "Mi compañero entrega un periódico a alguien.",
+          "Mi colega le entrega el periódico a alguien.",
+          "Mi colega le entrega un periódico a alguien.",
+          "Mi colega entrega el periódico a alguien.",
+          "Mi colega entrega un periódico a alguien."
+        ]
+      ]
+    },
+    {
+      "id": "q33",
+      "group": "g4",
+      "no": "8)",
+      "q": "카를로스는 절대 그것을 먹지 않는다.",
+      "a": [
+        [
+          "Carlos nunca lo come.",
+          "Carlos jamás lo come.",
+          "Carlos no lo come nunca.",
+          "Carlos no lo come jamás."
+        ]
+      ],
+      "note": "Carmen no me perdona nunca. = Carmen nunca me perdona. 와 같은 구조."
+    },
+    {
+      "id": "q34",
+      "group": "g4",
+      "no": "9)",
+      "q": "누가 나와 함께 중국으로 여행가기를 원합니까?",
+      "a": [
+        [
+          "¿Quién quiere viajar a China conmigo?",
+          "¿Quién quiere viajar conmigo a China?"
+        ]
+      ]
+    },
+    {
+      "id": "q35",
+      "group": "g4",
+      "no": "10)",
+      "q": "페드로는 손님들에게 와인을 팔아야 한다.",
+      "a": [
+        [
+          "Pedro tiene que vender vino a los clientes.",
+          "Pedro tiene que vender vino a los invitados.",
+          "Pedro tiene que vender el vino a los clientes.",
+          "Pedro tiene que vender el vino a los invitados.",
+          "Pedro tiene que venderles vino a los clientes.",
+          "Pedro tiene que venderles vino a los invitados.",
+          "Pedro tiene que venderles el vino a los clientes.",
+          "Pedro tiene que venderles el vino a los invitados.",
+          "Pedro les tiene que vender vino a los clientes.",
+          "Pedro les tiene que vender vino a los invitados.",
+          "Pedro les tiene que vender el vino a los clientes.",
+          "Pedro les tiene que vender el vino a los invitados."
+        ]
+      ]
+    },
+    {
+      "id": "q36",
+      "group": "g4",
+      "no": "11)",
+      "q": "우리는 그녀에게 그것을 전달한다.",
+      "a": [
+        [
+          "Nosotros se lo entregamos a ella.",
+          "Nosotros se lo entregamos.",
+          "Se lo entregamos a ella.",
+          "Se lo entregamos."
+        ]
+      ],
+      "note": "le + lo → se lo"
+    },
+    {
+      "id": "q37",
+      "group": "g4",
+      "no": "12)",
+      "q": "마리아는 너에 대해서 좋게 말한다. 그리고 너를 좋아한다.",
+      "a": [
+        [
+          "María habla bien de ti. Y te quiere.",
+          "María habla bien de ti. Y ella te quiere.",
+          "María habla bien de ti y te quiere.",
+          "María habla bien de ti y ella te quiere."
+        ]
+      ]
+    },
+    {
+      "id": "q38",
+      "group": "g4",
+      "no": "13)",
+      "q": "카를로스는 언제 한국어를 공부하니?",
+      "a": [
+        [
+          "¿Cuándo estudia Carlos coreano?",
+          "¿Cuándo estudia Carlos el coreano?",
+          "¿Cuándo estudia coreano Carlos?",
+          "¿Cuándo estudia el coreano Carlos?"
+        ]
+      ]
+    },
+    {
+      "id": "q39",
+      "group": "g4",
+      "no": "14)",
+      "q": "그는 일주일에 세 번 그것을 학교에서 공부한다.",
+      "a": [
+        [
+          "Él lo estudia tres veces a la semana en la escuela.",
+          "Él lo estudia tres veces por semana en la escuela.",
+          "Lo estudia tres veces a la semana en la escuela.",
+          "Lo estudia tres veces por semana en la escuela.",
+          "Él lo estudia en la escuela tres veces a la semana.",
+          "Él lo estudia en la escuela tres veces por semana.",
+          "Lo estudia en la escuela tres veces a la semana.",
+          "Lo estudia en la escuela tres veces por semana."
+        ]
+      ]
+    },
+    {
+      "id": "q40",
+      "group": "g4",
+      "no": "15)",
+      "q": "루이스는 거의 역사를 배우지 않는다. 그래서 그것에 대해서 말을 할 수 없다.",
+      "a": [
+        [
+          "Luis apenas aprende la historia. Por eso no puede hablar de ella.",
+          "Luis apenas aprende la historia. Así que no puede hablar de ella.",
+          "Luis apenas aprende historia. Por eso no puede hablar de ella.",
+          "Luis apenas aprende historia. Así que no puede hablar de ella."
+        ]
+      ],
+      "note": "apenas = 거의 ~않다 (동사 앞, no 없음). 그것(la historia) → 전치사 뒤 ella."
+    }
+  ]
+}

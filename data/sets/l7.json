@@ -1,0 +1,529 @@
+{
+  "title": "L7 연습문제",
+  "description": "시간·날짜·요일·계절·날씨 표현 (p.116~118)",
+  "icon": "📙",
+  "color": "orange",
+  "order": 40,
+  "groups": [
+    {
+      "id": "g1",
+      "name": "p.116~117 1번 · 시간·날짜·날씨 작문",
+      "inst": "다음 문장을 스페인어로 작문하시오.",
+      "tip": "시간은 ser + la/las + 시 + y/menos + 분(1시만 Es la, 나머지 Son las), \"몇 시에\"는 a las. 15분 = y cuarto/y quince, 30분 = y media/y treinta, 45분 = y cuarenta y cinco/다음 시 menos cuarto. 날짜는 (el) 일 + de + 월, \"~요일에\"는 el + 요일(매주는 los), 날씨는 hace(frío·calor·fresco·buen tiempo), 맑다·흐리다는 está despejado/nublado."
+    },
+    {
+      "id": "g2",
+      "name": "p.118 2번 · 질문에 답하기",
+      "inst": "다음 질문에 자유롭게 답변하시오.",
+      "tip": "질문의 동사·표현을 그대로 받아 완전한 문장으로 답한다. 몇 시에 → a las ~, 무슨 요일마다 → los + 요일(복수), 몇 월에 → en + 월, 날짜 → el + 일 + de + 월, 날씨 → Hace ~ / Llueve / Nieva."
+    },
+    {
+      "id": "g3",
+      "name": "p.118 3번 · 보기 단어로 빈칸 채우기",
+      "inst": "아래의 스페인어 문장을 보기의 단어를 사용해서 문장을 완성하세요.(중복 사용 가능) 보기: de, a, el día, la, a eso de, los, menos, en, por, de la semana",
+      "tip": "정각 en punto, 몇 시에 a (쯤에 a eso de), 오전·오후에 por la mañana/tarde, 매주 ~요일 los + 요일, 날짜 el (día) + 일 + de + 월, 계절 앞에는 en (la) primavera, ~분 전은 menos."
+    }
+  ],
+  "items": [
+    {
+      "id": "q1",
+      "group": "g1",
+      "no": "1",
+      "q": "지금은 오후 4시 25분이다.",
+      "a": [
+        [
+          "Ahora son las cuatro y veinticinco de la tarde.",
+          "Son las cuatro y veinticinco de la tarde."
+        ]
+      ]
+    },
+    {
+      "id": "q2",
+      "group": "g1",
+      "no": "2",
+      "q": "지금은 몇 시입니까?",
+      "a": [
+        [
+          "¿Qué hora es ahora?",
+          "¿Qué hora es?",
+          "¿Qué hora tienes ahora?",
+          "¿Qué hora tienes?",
+          "¿Qué hora tiene ahora?",
+          "¿Qué hora tiene?"
+        ]
+      ]
+    },
+    {
+      "id": "q3",
+      "group": "g1",
+      "no": "3",
+      "q": "11시 10분 전이다.",
+      "a": [
+        [
+          "Son las once menos diez.",
+          "Ahora son las once menos diez.",
+          "Son las diez y cincuenta.",
+          "Ahora son las diez y cincuenta."
+        ]
+      ],
+      "note": "\"~분 전\" = 다음 시 + menos + 분."
+    },
+    {
+      "id": "q4",
+      "group": "g1",
+      "no": "4",
+      "q": "오후 1시 15분이다.",
+      "a": [
+        [
+          "Es la una y cuarto de la tarde.",
+          "Ahora es la una y cuarto de la tarde.",
+          "Es la una y quince de la tarde.",
+          "Ahora es la una y quince de la tarde."
+        ]
+      ],
+      "note": "1시는 단수: Es la una (Son las 아님)."
+    },
+    {
+      "id": "q5",
+      "group": "g1",
+      "no": "5",
+      "q": "후안은 오후 3시에 도서관에 가려고 한다.",
+      "a": [
+        [
+          "Juan va a ir a la biblioteca a las tres de la tarde.",
+          "Juan va a la biblioteca a las tres de la tarde."
+        ]
+      ],
+      "star": "26-1",
+      "note": "~하려고 한다 = ir a + 원형, 몇 시에 = a las."
+    },
+    {
+      "id": "q6",
+      "group": "g1",
+      "no": "6",
+      "q": "시험은 2시 반부터 3시 45분까지이다.",
+      "a": [
+        [
+          "El examen es de dos y media a tres y cuarenta y cinco.",
+          "El examen es de dos y media a cuatro menos cuarto.",
+          "El examen es de dos y treinta a tres y cuarenta y cinco.",
+          "El examen es de dos y treinta a cuatro menos cuarto.",
+          "El examen es de las dos y media a las tres y cuarenta y cinco.",
+          "El examen es de las dos y media a las cuatro menos cuarto.",
+          "El examen es de las dos y treinta a las tres y cuarenta y cinco.",
+          "El examen es de las dos y treinta a las cuatro menos cuarto.",
+          "El examen es desde las dos y media hasta las tres y cuarenta y cinco.",
+          "El examen es desde las dos y media hasta las cuatro menos cuarto.",
+          "El examen es desde las dos y treinta hasta las tres y cuarenta y cinco.",
+          "El examen es desde las dos y treinta hasta las cuatro menos cuarto."
+        ]
+      ],
+      "note": "~부터 ~까지 = de A a B (= desde las A hasta las B, p.111)."
+    },
+    {
+      "id": "q7",
+      "group": "g1",
+      "no": "7",
+      "q": "오늘은 며칠입니까?",
+      "a": [
+        [
+          "¿Qué fecha es hoy?",
+          "¿A cuántos estamos hoy?"
+        ]
+      ]
+    },
+    {
+      "id": "q8",
+      "group": "g1",
+      "no": "8",
+      "q": "오늘은 7월 17일이다.",
+      "a": [
+        [
+          "Hoy es diecisiete de julio.",
+          "Hoy es el diecisiete de julio.",
+          "Hoy es el día diecisiete de julio.",
+          "Estamos a diecisiete de julio.",
+          "Hoy estamos a diecisiete de julio."
+        ]
+      ],
+      "note": "날짜 = (el día) 일 + de + 월. 7월 julio."
+    },
+    {
+      "id": "q9",
+      "group": "g1",
+      "no": "9",
+      "q": "나의 칠레 친구는 수요일에 한국에 도착한다.",
+      "a": [
+        [
+          "Mi amigo chileno llega a Corea el miércoles."
+        ]
+      ],
+      "star": "22-1 · 23-1 · 25겨울 · 26-1",
+      "note": "\"수요일에\"는 el miércoles (전치사 없이 el). 시험에선 chileno → mexicano, Corea → 학교·도서관으로 바뀌어 나왔다."
+    },
+    {
+      "id": "q10",
+      "group": "g1",
+      "no": "10",
+      "q": "우리는 목요일 아침마다 회의가 있다.",
+      "a": [
+        [
+          "Tenemos reunión cada jueves por la mañana.",
+          "Tenemos una reunión cada jueves por la mañana.",
+          "Tenemos una reunión los jueves por la mañana.",
+          "Nosotros tenemos una reunión los jueves por la mañana.",
+          "Tenemos reunión los jueves por la mañana.",
+          "Tenemos una reunión todos los jueves por la mañana.",
+          "Los jueves por la mañana tenemos una reunión."
+        ]
+      ],
+      "note": "매주 ~요일 = los + 요일(복수형)."
+    },
+    {
+      "id": "q11",
+      "group": "g1",
+      "no": "11",
+      "q": "여름에는 매우 덥지만, 밤에는 선선하다.",
+      "a": [
+        [
+          "En verano hace mucho calor, pero por la noche hace fresco.",
+          "En verano hace mucho calor, pero de noche hace fresco.",
+          "En el verano hace mucho calor, pero por la noche hace fresco."
+        ]
+      ],
+      "note": "매우 덥다 = hace mucho calor (muy 아님)."
+    },
+    {
+      "id": "q12",
+      "group": "g1",
+      "no": "12",
+      "q": "오늘은 날씨가 어때요?",
+      "a": [
+        [
+          "¿Qué tiempo hace hoy?"
+        ]
+      ]
+    },
+    {
+      "id": "q13",
+      "group": "g1",
+      "no": "13",
+      "q": "날씨가 좋습니다. 그리고 맑습니다.",
+      "a": [
+        [
+          "Hace buen tiempo y está despejado.",
+          "Hace buen tiempo. Y está despejado."
+        ]
+      ],
+      "star": "26-1",
+      "note": "맑다는 hace가 아니라 está despejado."
+    },
+    {
+      "id": "q14",
+      "group": "g1",
+      "no": "14",
+      "q": "겨울에는 기후가 매우 건조하다.",
+      "a": [
+        [
+          "En invierno el clima es muy seco.",
+          "En el invierno el clima es muy seco."
+        ]
+      ],
+      "note": "el clima(남성) → seco. p.114 \"Por eso el clima es seco.\""
+    },
+    {
+      "id": "q15",
+      "group": "g1",
+      "no": "15",
+      "q": "우리 가족은 동유럽을 여행하려고 한다.",
+      "a": [
+        [
+          "Mi familia va a viajar a Europa del Este.",
+          "Mi familia va a viajar al este de Europa.",
+          "Mi familia va a viajar por el este de Europa.",
+          "Nuestra familia va a viajar al este de Europa.",
+          "Mi familia quiere viajar al este de Europa."
+        ]
+      ],
+      "note": "familia는 3인칭 단수(va). p.115 \"Quiero viajar al sur de América Latina.\""
+    },
+    {
+      "id": "q16",
+      "group": "g1",
+      "no": "16",
+      "q": "나는 오후 다섯 시쯤에 마리아를 볼 것이다.",
+      "a": [
+        [
+          "Yo voy a ver a María a las cinco de la tarde.",
+          "Voy a ver a María a las cinco de la tarde.",
+          "Voy a ver a María a eso de las cinco de la tarde.",
+          "Yo voy a ver a María a eso de las cinco de la tarde.",
+          "Voy a ver a María sobre las cinco de la tarde."
+        ]
+      ],
+      "note": "교재 정답은 \"a las cinco\"(쯤 생략). \"~시쯤에\"를 살리면 a eso de (= sobre), p.111. 사람 목적어 앞 a."
+    },
+    {
+      "id": "q17",
+      "group": "g1",
+      "no": "17",
+      "q": "그들은 항상 오전 10시 30분에 교실에 도착한다.",
+      "a": [
+        [
+          "Ellos siempre llegan a las diez y media a la clase.",
+          "Ellos siempre llegan a las diez y treinta a la clase.",
+          "Siempre llegan a las diez y media a la clase.",
+          "Siempre llegan a las diez y treinta a la clase.",
+          "Ellos siempre llegan al aula a las diez y media de la mañana.",
+          "Ellos siempre llegan al aula a las diez y treinta de la mañana.",
+          "Ellos siempre llegan a clase a las diez y media de la mañana.",
+          "Ellos siempre llegan a clase a las diez y treinta de la mañana.",
+          "Ellos siempre llegan a la clase a las diez y media de la mañana.",
+          "Ellos siempre llegan a la clase a las diez y treinta de la mañana.",
+          "Siempre llegan al aula a las diez y media de la mañana.",
+          "Siempre llegan al aula a las diez y treinta de la mañana.",
+          "Siempre llegan a clase a las diez y media de la mañana.",
+          "Siempre llegan a clase a las diez y treinta de la mañana.",
+          "Siempre llegan a la clase a las diez y media de la mañana.",
+          "Siempre llegan a la clase a las diez y treinta de la mañana."
+        ]
+      ]
+    },
+    {
+      "id": "q18",
+      "group": "g1",
+      "no": "18",
+      "q": "크리스마스는 12월 25일이다. 그리고 12월에는 날씨가 춥다.",
+      "a": [
+        [
+          "La Navidad es el veinticinco de diciembre. Y hace frío.",
+          "La Navidad es el veinticinco de diciembre y hace frío.",
+          "La Navidad es el veinticinco de diciembre. Y en diciembre hace frío.",
+          "La Navidad es el veinticinco de diciembre y en diciembre hace frío.",
+          "La Navidad es el día veinticinco de diciembre. Y en diciembre hace frío.",
+          "La Navidad es el día veinticinco de diciembre y en diciembre hace frío.",
+          "Navidad es el veinticinco de diciembre. Y en diciembre hace frío.",
+          "Navidad es el veinticinco de diciembre y en diciembre hace frío."
+        ]
+      ],
+      "note": "월을 부사구로 쓰면 en + 월 (p.112)."
+    },
+    {
+      "id": "q19",
+      "group": "g1",
+      "no": "19",
+      "q": "당신들은 토요일마다 영화관에 가는 것을 좋아한다.",
+      "a": [
+        [
+          "Ustedes quieren ir al cine los sábados.",
+          "Ustedes quieren ir al cine todos los sábados.",
+          "A ustedes les gusta ir al cine los sábados.",
+          "Les gusta ir al cine los sábados.",
+          "A ustedes les gusta ir al cine todos los sábados."
+        ]
+      ],
+      "note": "교재 정답은 querer(Ustedes quieren ir…). gustar로 쓰면 A ustedes les gusta + 동사원형(단수 gusta). 토요일마다 = los sábados."
+    },
+    {
+      "id": "q20",
+      "group": "g1",
+      "no": "20",
+      "q": "우리는 어느 계절에 스키를 탈 수 있나요?",
+      "a": [
+        [
+          "¿En qué estación podemos esquiar?",
+          "¿En qué estación podemos esquiar nosotros?",
+          "¿En qué estación del año podemos esquiar?"
+        ]
+      ]
+    },
+    {
+      "id": "q21",
+      "group": "g2",
+      "no": "1",
+      "q": "¿A qué hora tienes la primera clase en este semestre?",
+      "a": [
+        [
+          "La tengo a las nueve de la mañana.",
+          "Tengo la primera clase a las nueve de la mañana.",
+          "Tengo la primera clase a las nueve."
+        ]
+      ],
+      "ko": "이번 학기에 첫 수업은 몇 시에 있니?",
+      "note": "자유 답변 — 예시 답안. 시각만 바꿔 a las ~ 로 답하면 된다."
+    },
+    {
+      "id": "q22",
+      "group": "g2",
+      "no": "2",
+      "q": "¿Qué días vas a la clase de español?",
+      "a": [
+        [
+          "Voy cada martes y jueves.",
+          "Voy a la clase de español cada martes y jueves.",
+          "Voy a la clase de español los martes y los jueves.",
+          "Voy a la clase de español los lunes y los miércoles.",
+          "Voy a la clase los martes y los jueves.",
+          "Voy a la clase los lunes y los miércoles."
+        ]
+      ],
+      "ko": "무슨 요일마다 스페인어 수업에 가니?",
+      "note": "자유 답변 — 예시 답안. 매주 요일은 los + 요일."
+    },
+    {
+      "id": "q23",
+      "group": "g2",
+      "no": "3",
+      "q": "¿En qué mes quieres celebrar tu boda y por qué?",
+      "a": [
+        [
+          "Quiero celebrar mi boda en octubre porque hace fresco.",
+          "Quiero celebrar mi boda en mayo porque hace buen tiempo.",
+          "Quiero celebrar mi boda en el mes de mayo porque hace buen tiempo.",
+          "Quiero celebrar mi boda en mayo porque en mayo hace buen tiempo."
+        ]
+      ],
+      "ko": "몇 월에 결혼식을 올리고 싶니? 그리고 왜?",
+      "note": "자유 답변 — 예시 답안. 월 앞에는 en, 이유는 porque ~."
+    },
+    {
+      "id": "q24",
+      "group": "g2",
+      "no": "4",
+      "q": "¿Qué tiempo hace en invierno en Corea?",
+      "a": [
+        [
+          "Hace frío y a veces nieva.",
+          "Hace mucho frío y a veces nieva.",
+          "Hace mucho frío. Y a veces nieva.",
+          "En invierno hace mucho frío y a veces nieva.",
+          "En Corea hace mucho frío en invierno y a veces nieva."
+        ]
+      ],
+      "ko": "한국의 겨울 날씨는 어때?",
+      "note": "자유 답변 — 예시 답안."
+    },
+    {
+      "id": "q25",
+      "group": "g2",
+      "no": "5",
+      "q": "¿Cuándo es tu cumpleaños?",
+      "a": [
+        [
+          "Mi cumple es el veinte de noviembre.",
+          "Mi cumpleaños es el veinte de noviembre.",
+          "Mi cumpleaños es el diez de abril.",
+          "Es el diez de abril.",
+          "Mi cumpleaños es el día diez de abril."
+        ]
+      ],
+      "ko": "네 생일은 언제니?",
+      "note": "자유 답변 — 예시 답안. 부록 정답은 \"Mi cumple es el veide de naienbre.\"로 오타가 나 있어 veinte de noviembre로 고쳤다. cumple = cumpleaños 줄임말. 날짜 = el + 일 + de + 월."
+    },
+    {
+      "id": "q26",
+      "group": "g3",
+      "no": "1",
+      "q": "Ahora son las cuatro ___ punto de la tarde.",
+      "a": [
+        "en"
+      ],
+      "ko": "지금은 오후 4시 정각이다."
+    },
+    {
+      "id": "q27",
+      "group": "g3",
+      "no": "2",
+      "q": "Este mes los alumnos tienen que asistir a la clase ___ sábados.",
+      "a": [
+        "los"
+      ],
+      "ko": "이번 달에 학생들은 토요일마다 수업에 참석해야 한다."
+    },
+    {
+      "id": "q28",
+      "group": "g3",
+      "no": "3",
+      "q": "Mañana ___ la mañana quiero ir a la playa.",
+      "a": [
+        "por"
+      ],
+      "ko": "내일 오전에 나는 해변에 가고 싶다."
+    },
+    {
+      "id": "q29",
+      "group": "g3",
+      "no": "4",
+      "q": "Pedro y usted pueden quedar ___ las diez de la mañana.",
+      "a": [
+        [
+          "a eso de",
+          "a"
+        ]
+      ],
+      "ko": "페드로와 당신은 오전 10시쯤(10시에) 만날 수 있다.",
+      "note": "a eso de(~쯤에)가 의도된 답, a(~에)도 문법적으로 가능."
+    },
+    {
+      "id": "q30",
+      "group": "g3",
+      "no": "5",
+      "q": "Mi cumpleaños es ___ catorce de noviembre.",
+      "a": [
+        "el día"
+      ],
+      "ko": "내 생일은 11월 14일이다."
+    },
+    {
+      "id": "q31",
+      "group": "g3",
+      "no": "6",
+      "q": "En ___ primavera hace fresco.",
+      "a": [
+        "la"
+      ],
+      "ko": "봄에는 날씨가 선선하다."
+    },
+    {
+      "id": "q32",
+      "group": "g3",
+      "no": "7",
+      "q": "¿Qué día ___ es hoy?",
+      "a": [
+        "de la semana"
+      ],
+      "ko": "오늘은 무슨 요일입니까?"
+    },
+    {
+      "id": "q33",
+      "group": "g3",
+      "no": "8",
+      "q": "Mi cumpleaños es el ocho ___ septiembre.",
+      "a": [
+        "de"
+      ],
+      "ko": "내 생일은 9월 8일이다."
+    },
+    {
+      "id": "q34",
+      "group": "g3",
+      "no": "9",
+      "q": "Tengo que llegar a la escuela a las nueve ___ quince.",
+      "a": [
+        "menos"
+      ],
+      "ko": "나는 9시 15분 전(8시 45분)에 학교에 도착해야 한다."
+    },
+    {
+      "id": "q35",
+      "group": "g3",
+      "no": "10",
+      "q": "Marta quiere ver a José ___ las doce en punto de la noche.",
+      "a": [
+        "a"
+      ],
+      "ko": "마르타는 밤 12시 정각에 호세를 보고 싶어 한다.",
+      "note": "en punto(정각)가 있으므로 a eso de(~쯤)는 어색하다 → a."
+    }
+  ]
+}
