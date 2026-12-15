@@ -317,3 +317,14 @@ svg{flex:none}
 .fb .note{margin-top:4px}
 .linkbtn{background:none;border:0;padding:6px 0 0;font-size:.85rem;font-weight:800;color:inherit;text-decoration:underline;opacity:.8}
 .l-foot .fb{max-height:46vh;overflow:auto}
+
+/* 힌트: 단어 타일 */
+.hint-btn{display:block;margin:18px auto 0;padding:10px 18px;border:2px solid var(--line);border-bottom-width:4px;border-radius:14px;background:var(--surface);color:var(--blue-t);font-weight:800;font-size:.95rem}
+.hint-btn:active{transform:translateY(2px);border-bottom-width:2px}
+.hint-btn.on{color:var(--muted)}
+.zone.hint{min-height:62px;margin-bottom:14px;padding:6px 0;gap:8px;background:none;border-bottom:2px solid var(--line)}
+.pool.hint{gap:8px;margin-bottom:8px}
+.sent + .pool.hint{margin-top:20px}
+.slot-label{margin:12px 0 0;font-size:.85rem;font-weight:800;color:var(--muted)}
+/* 타일을 다시 누르면 빠지도록 사용한 타일도 누를 수 있게 */
+.pool.hint .tile.used{pointer-events:auto}

@@ -19,8 +19,8 @@ function toast(msg){ const t = $('#toast'); t.textContent = msg; t.classList.add
 
 /* ---------- text & grading ---------- */
 const stripAcc = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('NFC');
-function norm(s, strict = O.strict){
-  const x = String(s).toLowerCase().normalize('NFC').replace(/[¿¡?!.,;:"'«»()–—\-]/g, ' ').replace(/\s+/g, ' ').trim();
+function norm(s, strict = O.accent){
+  const x = String(s).toLowerCase().normalize('NFC').replace(/[¿¡?!.,;:…"'«»()–—\-]/g, ' ').replace(/\s+/g, ' ').trim();
   return strict ? x : stripAcc(x).replace(/ñ/g, 'n');
 }
 const alts = slot => Array.isArray(slot) ? slot : [slot];
@@ -30,7 +30,7 @@ const fillBlanks = it => it.q.split(BL).map((p, i, arr) => i < arr.length - 1 ? 
 
 /* ---------- options & progress ---------- */
 const K = { opts: 'repaso-final.v1.opts', prog: 'repaso-final.v1.progress' };
-const DEF = { len: 10, strict: true, sound: true, speak: true, theme: 'auto', goal: 20, order: 'book' };
+const DEF = { len: 10, accent: false, sound: true, speak: true, theme: 'auto', goal: 20, order: 'book' };
 const O = Object.assign({}, DEF, lsGet(K.opts, {}));
 const saveOpts = () => lsSet(K.opts, O);
 const P = Object.assign({ items: {}, days: {}, xp: 0 }, lsGet(K.prog, {}));
@@ -59,7 +59,10 @@ function prep(set){
     const stars = its.filter(it => it.star).length;
     return { id: 'g-' + g.id, title: g.name, sub: `${its.length}문제${stars ? ` · ⭐${stars}` : ''}`, icon: 'chat', group: g, book: true, items: its.map(it => it.id) };
   }).filter(n => n.items.length);
-  sections.push({ title: '문제 풀기', nodes });
+  nodes.forEach(n => { // 연속된 같은 unit 을 한 구역으로
+    const t = n.group.unit || '문제 풀기', last = sections[sections.length - 1];
+    if (last && last.title === t) last.nodes.push(n); else sections.push({ title: t, nodes: [n] });
+  });
   const all = set.items.map(it => it.id);
   const star = set.items.filter(it => it.star).map(it => it.id);
   const rev = [];
@@ -117,7 +120,53 @@ function buildQ(set, spec){
   q.values = it.a.map(() => ''); q.results = it.a.map(() => null);
   return q;
 }
+/* ---------- hint (set.hints: true 인 세트만) ----------
+   작성형: 정답 단어를 섞은 타일을 눌러 문장을 만든다. 빈칸형·한 단어 답: 오답 보기를 섞어 고른다 */
+const words = s => s.replace(/[¿¡?!.,;:…"«»()]/g, ' ').split(/\s+/).filter(Boolean);
+function distractors(set, it, n){
+  const ok = new Set(it.a.flatMap(alts).map(a => norm(a, false))), seen = new Set(), out = [];
+  const same = set.items.filter(x => x.group === it.group), rest = set.items.filter(x => x.group !== it.group && isBlank(x) === isBlank(it));
+  for (const x of [...shuffle(same), ...shuffle(rest)]) for (const slot of x.a) {
+    const a = alts(slot)[0], k = norm(a, false);
+    if (out.length >= n) return out;
+    if (ok.has(k) || seen.has(k) || words(a).length > 3) continue;
+    seen.add(k); out.push(words(a).join(' '));
+  }
+  return out;
+}
+function openHint(set, q){
+  const tiles = ts => shuffle(ts).map((t, k) => ({ t, k }));
+  if (!q.pools) {
+    const it = q.item;
+    if (q.blank) q.pools = [tiles([...it.a.map(s => alts(s)[0]), ...distractors(set, it, 3)])];
+    else q.pools = it.a.map(s => { const w = words(alts(s)[0]); return tiles(w.length > 1 ? w : [...w, ...distractors(set, it, 3)]); });
+  }
+  q.placed = q.item.a.map(() => q.blank ? null : []);
+  q.values = q.item.a.map(() => '');
+  q.hint = q.hinted = true;
+}
+function tapTile(q, pi, k){
+  const t = q.pools[pi].find(x => x.k === k).t;
+  if (q.blank) {
+    const at = q.placed.indexOf(k);
+    if (at >= 0) { q.placed[at] = null; q.values[at] = ''; return; }
+    let i = q.values.findIndex(v => !v.trim()); if (i < 0) i = q.values.length - 1;
+    q.placed[i] = k; q.values[i] = t;
+  } else {
+    const pl = q.placed[pi], at = pl.indexOf(k);
+    if (at >= 0) pl.splice(at, 1); else pl.push(k);
+    q.values[pi] = pl.map(x => q.pools[pi].find(y => y.k === x).t).join(' ');
+  }
+  if (O.speak) speak(t);
+}
+const tileBtn = (pi, x, cls = '') => `<button class="tile es ${cls}" data-act="tile" data-p="${pi}" data-k="${x.k}">${esc(x.t)}</button>`;
+const hintBtn = (set, q) => !set.hints || q.answered ? '' : q.hint
+  ? `<button class="hint-btn on" data-act="hint-off">직접 쓰기</button>`
+  : `<button class="hint-btn" data-act="hint">💡 힌트 · 단어 눌러서 ${q.blank ? '채우기' : '만들기'}</button>`;
+
 const canCheck = q => q && !q.answered && q.values.some(v => v.trim());
+// 정답이지만 악센트가 빠진 답이 있으면 알려 준다 (시험에서는 감점)
+const accentMissed = q => q.ok && !q.skipped && !q.overridden && q.values.some(v => !q.item.a.flatMap(alts).some(a => norm(a, true) === norm(v, true)));
 function grade(q){
   const A = q.item.a;
   if (q.blank) {
@@ -321,7 +370,7 @@ function renderSheet(){
       <div class="opt-group"><h3>복습 레슨 길이</h3>${seg('len', [[5, '5문제'], [10, '10문제'], [15, '15문제'], [20, '20문제']])}</div>
       <div class="opt-group"><h3>하루 목표</h3>${seg('goal', [[10, '10 XP'], [20, '20 XP'], [30, '30 XP'], [50, '50 XP']])}</div>
       <div class="opt-group">
-        ${sw('strict', '악센트까지 정확히 채점', '시험처럼 강세 빠지면 오답 (sé ≠ se)')}
+        ${sw('accent', '악센트까지 정확히 채점', '켜면 시험처럼 강세 빠지면 오답 (sé ≠ se)')}
         ${sw('sound', '효과음')}
         ${canSpeak ? sw('speak', '정답 발음 자동 재생', '기기에 스페인어 음성이 있어야 해요') : ''}
       </div>
@@ -361,13 +410,17 @@ function renderLesson(set){
       }
       return escBr(p) + b;
     }).join('');
-    body = `<p class="sent es exq" lang="es">${html}</p>${q.answered ? '' : accentBar()}`;
+    body = `<p class="sent es exq" lang="es">${html}</p>${q.answered ? '' : q.hint
+      ? `<div class="pool hint" aria-label="보기">${q.pools[0].map(x => tileBtn(0, x, q.placed.includes(x.k) ? 'used' : '')).join('')}</div>` : accentBar()}`;
   } else {
     const n = it.a.length;
     body = `<div class="qbox ${/[가-힣]/.test(it.q) ? '' : 'es'}">${escBr(it.q)}</div>
       ${n > 1 ? `<p class="need">답 ${n}개를 모두 쓰세요 (순서 상관없음)</p>` : ''}
-      ${q.values.map((v, i) => `<input class="typed ${q.answered ? (q.results[i] ? 'ok' : 'bad') : ''}" data-wi="${i}" value="${esc(v)}" ${q.answered ? 'disabled' : ''} placeholder="${n > 1 ? `답 ${i + 1}` : '스페인어로 쓰세요'}" ${INPUT_ATTR} aria-label="답 ${i + 1}">`).join('')}
-      ${q.answered ? '' : accentBar()}`;
+      ${q.hint && !q.answered ? q.pools.map((pool, i) => `${n > 1 ? `<p class="slot-label">답 ${i + 1}</p>` : ''}
+        <div class="zone hint" aria-label="만든 문장">${q.placed[i].map(k => tileBtn(i, pool.find(x => x.k === k))).join('')}</div>
+        <div class="pool hint" aria-label="단어">${pool.map(x => tileBtn(i, x, q.placed[i].includes(x.k) ? 'used' : '')).join('')}</div>`).join('')
+      : q.values.map((v, i) => `<input class="typed ${q.answered ? (q.results[i] ? 'ok' : 'bad') : ''}" data-wi="${i}" value="${esc(v)}" ${q.answered ? 'disabled' : ''} placeholder="${n > 1 ? `답 ${i + 1}` : '스페인어로 쓰세요'}" ${INPUT_ATTR} aria-label="답 ${i + 1}">`).join('')}
+      ${q.answered || q.hint ? '' : accentBar()}`;
   }
 
   const showCombo = L.combo >= 3 && !q.answered;
@@ -379,9 +432,10 @@ function renderLesson(set){
     </div>
     <main class="l-body" id="lbody">
       ${showCombo ? `<p class="combo-pop">${L.combo}연속 정답!</p>` : ''}
-      <div class="qmeta"><span class="chip">${esc(g.name)}${it.no ? ` · ${esc(it.no)}` : ''}</span>${it.star ? `<span class="chip star">⭐ 족보 ${esc(it.star)}</span>` : ''}${L.queue[L.i].retry ? `<span class="chip retry">${ic('target', 14)} 다시 도전</span>` : ''}</div>
-      <h1 class="q-title inst">${escBr(g.inst || '')}</h1>
+      <div class="qmeta"><span class="chip">${esc(g.name)}${it.no ? ` · ${esc(it.no)}` : ''}</span>${it.star ? `<span class="chip star">⭐ 족보 ${esc(it.star)}</span>` : it.src ? `<span class="chip">${esc(it.src)}</span>` : ''}${L.queue[L.i].retry ? `<span class="chip retry">${ic('target', 14)} 다시 도전</span>` : ''}</div>
+      <h1 class="q-title inst">${escBr(it.inst || g.inst || '')}</h1>
       ${body}
+      ${hintBtn(set, q)}
     </main>
     ${footer(set, q)}
   </div>`;
@@ -416,6 +470,7 @@ function footer(set, q){
     <div class="fb"><span class="badge">${ic(q.ok ? 'check' : 'close', 34, 3.4)}</span><div style="min-width:0">
       <h3>${q.ok ? esc(q.praise) : '정답:'}</h3>
       ${answerHtml(it)}
+      ${accentMissed(q) ? '<p class="ko note">✏️ 정답 처리했지만 악센트가 빠졌어요. 시험에선 감점이니 위 철자를 확인하세요.</p>' : ''}
       ${it.ko ? `<p class="ko">${escBr(it.ko)}</p>` : ''}
       ${it.note ? `<p class="ko note">💡 ${escBr(it.note)}</p>` : ''}
       ${!q.ok && g.tip ? `<p class="tip"><b>${esc(g.name)}</b>${escBr(g.tip)}</p>` : ''}
@@ -426,9 +481,11 @@ function footer(set, q){
 }
 const sayBtn = t => canSpeak ? `<button class="say sm" data-act="say" data-t="${esc(t)}" aria-label="발음 듣기">${ic('speaker', 16, 2.4)}</button>` : '';
 
-function record(set, key, ok){
+// 힌트로 맞히면 연속 정답은 1까지만 — '익힘'(2연속)은 힌트 없이 맞혀야 된다
+const nextStreak = (s, hinted) => hinted ? Math.max(s || 0, 1) : (s || 0) + 1;
+function record(set, key, ok, hinted){
   const st = setStats(set.id), r = st[key] || { r: 0, w: 0, s: 0 };
-  if (ok) { r.r++; r.s = (r.s || 0) + 1; } else { r.w++; r.s = 0; }
+  if (ok) { r.r++; r.s = nextStreak(r.s, hinted); } else { r.w++; r.s = 0; }
   r.t = Date.now(); st[key] = r; saveProg();
 }
 function submit(set, skipped){
@@ -437,7 +494,7 @@ function submit(set, skipped){
   q.ok = skipped ? false : grade(q);
   if (skipped) { q.skipped = true; q.results = q.item.a.map(() => false); }
   q.answered = true; q.praise = pickOne(PRAISE);
-  record(set, q.key, q.ok);
+  record(set, q.key, q.ok, q.hinted);
   if (q.ok) { L.ok++; L.combo++; L.best = Math.max(L.best, L.combo); }
   else {
     L.bad++; L.combo = 0;
@@ -453,8 +510,8 @@ function override(set){
   // 채점이 놓친 정답(다른 표현)을 스스로 정답 처리: 방금 기록한 오답을 되돌린다
   const q = L.q; if (!q || !q.answered || q.ok) return;
   const st = setStats(set.id), r = st[q.key];
-  if (r) { r.w = Math.max(0, r.w - 1); r.r++; r.s = (r.s || 0) + 1; saveProg(); }
-  q.ok = true; L.bad--; L.ok++; L.combo++; L.best = Math.max(L.best, L.combo);
+  if (r) { r.w = Math.max(0, r.w - 1); r.r++; r.s = nextStreak(r.s, q.hinted); saveProg(); }
+  q.ok = q.overridden = true; L.bad--; L.ok++; L.combo++; L.best = Math.max(L.best, L.combo);
   L.missed = L.missed.filter(k => k !== q.key);
   const qi = L.queue.findIndex((x, i) => i > L.i && x.key === q.key && x.retry);
   if (qi > 0) { L.queue.splice(qi, 1); L.retried.delete(q.key); }
@@ -563,6 +620,9 @@ document.addEventListener('click', e => {
     case 'say': speak(b.dataset.t); break;
     case 'check': submit(set); break;
     case 'skip': submit(set, true); break;
+    case 'hint': if (L && L.q && !L.q.answered) { openHint(set, L.q); renderLesson(set); } break;
+    case 'hint-off': if (L && L.q && !L.q.answered) { L.q.hint = false; renderLesson(set); } break;
+    case 'tile': if (L && L.q && !L.q.answered) { tapTile(L.q, +b.dataset.p, +b.dataset.k); renderLesson(set); } break;
     case 'override': override(set); break;
     case 'next': next(set); break;
     case 'leave': go('#/s/' + set.id); break;

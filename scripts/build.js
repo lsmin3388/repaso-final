@@ -19,7 +19,7 @@ function validate(file, d){
   const f = path.basename(file), id = path.basename(file, '.json');
   if (!ID_RE.test(id)) err(f, `파일 이름은 소문자·숫자·하이픈만: "${id}"`);
   if (!d || typeof d !== 'object' || Array.isArray(d)) { err(f, '최상위는 객체'); return null; }
-  const known = ['title', 'description', 'icon', 'color', 'order', 'groups', 'items'];
+  const known = ['title', 'description', 'icon', 'color', 'order', 'hints', 'groups', 'items'];
   for (const k of Object.keys(d)) if (!known.includes(k)) warn(f, `알 수 없는 필드 "${k}" (무시됨)`);
   if (!isStr(d.title)) err(f, 'title 이 필요해요');
   if (d.color != null && !COLORS.includes(d.color)) err(f, `color 는 ${COLORS.join('|')}`);
@@ -50,12 +50,12 @@ function validate(file, d){
     if (nb && nb !== it.a.length) err(f, `${w}: 빈칸 ${nb}개인데 정답 ${it.a.length}개`);
     if (!nb && it.a.length > 3) warn(f, `${w}: 입력칸이 ${it.a.length}개 — 맞나요?`);
     if (/_{4,}/.test(it.q)) warn(f, `${w}: 밑줄 4개 이상 — 빈칸은 ___ 로 통일`);
-    for (const k of ['ko', 'star', 'note', 'no']) if (it[k] != null && typeof it[k] !== 'string') err(f, `${w}: ${k} 는 문자열`);
+    for (const k of ['ko', 'star', 'src', 'inst', 'note', 'no']) if (it[k] != null && typeof it[k] !== 'string') err(f, `${w}: ${k} 는 문자열`);
     const key = it.group + '|' + it.q;
     if (seenQ.has(key)) warn(f, `${w}: ${seenQ.get(key)} 와 같은 문제`); else seenQ.set(key, w);
   });
   for (const g of gids) if (!items.some(it => it.group === g)) warn(f, `group "${g}" 에 문제가 없어요`);
-  return { id, title: d.title, description: d.description || '', icon: d.icon || '', color: d.color || 'green', order: d.order ?? 100, groups, items };
+  return { id, title: d.title, description: d.description || '', icon: d.icon || '', color: d.color || 'green', order: d.order ?? 100, hints: !!d.hints, groups, items };
 }
 
 if (!fs.existsSync(SETS_DIR)) { console.error('data/sets 폴더가 없어요'); process.exit(1); }
