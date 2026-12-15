@@ -165,6 +165,44 @@ const hintBtn = (set, q) => !set.hints || q.answered ? '' : q.hint
   : `<button class="hint-btn" data-act="hint">💡 힌트 · 단어 눌러서 ${q.blank ? '채우기' : '만들기'}</button>`;
 
 const canCheck = q => q && !q.answered && q.values.some(v => v.trim());
+// 작성형 오답: 가장 가까운 정답과 단어별로 비교 → [{t:'same'|'add'|'del', w}] (add = 빠뜨린 말, del = 잘못 쓴 말)
+function diffWords(mine, ans){
+  const a = words(mine), b = words(ans), n = a.length, m = b.length, eq = (i, j) => norm(a[i]) === norm(b[j]);
+  const D = Array.from({ length: n + 1 }, () => Array(m + 1).fill(0));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) D[i][j] = eq(i, j) ? D[i + 1][j + 1] + 1 : Math.max(D[i + 1][j], D[i][j + 1]);
+  const out = []; let i = 0, j = 0;
+  while (i < n || j < m) {
+    if (i < n && j < m && eq(i, j)) { out.push({ t: 'same', w: b[j] }); i++; j++; }
+    else if (i < n && (j >= m || D[i + 1][j] >= D[i][j + 1])) out.push({ t: 'del', w: a[i++] });
+    else out.push({ t: 'add', w: b[j++] });
+  }
+  return { ops: out, same: D[0][0], cost: n + m - 2 * D[0][0], n, m };
+}
+function diffHtml(q){
+  if (q.blank || q.ok || q.skipped) return '';
+  const A = q.item.a, hit = v => A.findIndex(slot => alts(slot).some(a => norm(a) === norm(v)));
+  const done = new Set(q.values.filter((v, i) => q.results[i]).map(hit));
+  return q.values.map((v, i) => {
+    if (q.results[i]) return '';
+    const label = A.length > 1 ? `답 ${i + 1}: ` : '';
+    if (!v.trim()) return `<p>${label}아직 쓰지 않았어요.</p>`;
+    if (A.length > 1 && done.has(hit(v))) return `<p>${label}같은 답을 두 번 썼어요. 다른 표현도 써야 해요.</p>`;
+    const d = A.flatMap((slot, k) => done.has(k) ? [] : alts(slot)).map(a => diffWords(v, a)).sort((x, y) => x.cost - y.cost)[0];
+    if (!d || d.same * 2 < d.m) return ''; // 절반도 안 맞으면 비교가 오히려 헷갈린다
+    const key = w => norm(w), adds = [], dels = [], subs = [];
+    for (let k = 0; k < d.ops.length;) { // 붙어 있는 del·add 묶음 = 고칠 말
+      if (d.ops[k].t === 'same') { k++; continue; }
+      const de = [], ad = [];
+      for (; k < d.ops.length && d.ops[k].t !== 'same'; k++) (d.ops[k].t === 'del' ? de : ad).push(d.ops[k].w);
+      if (de.length && ad.length) subs.push([de.join(' '), ad.join(' ')]); else if (ad.length) adds.push(ad.join(' ')); else dels.push(de.join(' '));
+    }
+    const bag = t => d.ops.filter(o => o.t === t).map(o => key(o.w)).sort().join(' ');
+    const msg = bag('add') === bag('del') ? ['단어는 다 맞았고 순서만 달라요.'] : [
+      adds.length && `빠진 말: <b>${adds.map(esc).join(', ')}</b>`, dels.length && `빼야 할 말: <b>${dels.map(esc).join(', ')}</b>`,
+      subs.length && `고칠 말: <b>${subs.map(([x, y]) => `${esc(x)} → ${esc(y)}`).join(', ')}</b>`].filter(Boolean);
+    return `<p>${label}${msg.join(' · ')}</p><p class="es dline">${d.ops.map(o => o.t === 'same' ? esc(o.w) : o.t === 'add' ? `<ins>${esc(o.w)}</ins>` : `<del>${esc(o.w)}</del>`).join(' ')}</p>`;
+  }).join('');
+}
 // 정답이지만 악센트가 빠진 답이 있으면 알려 준다 (시험에서는 감점)
 const accentMissed = q => q.ok && !q.skipped && !q.overridden && q.values.some(v => !q.item.a.flatMap(alts).some(a => norm(a, true) === norm(v, true)));
 function grade(q){
@@ -470,10 +508,12 @@ function footer(set, q){
     <div class="fb"><span class="badge">${ic(q.ok ? 'check' : 'close', 34, 3.4)}</span><div style="min-width:0">
       <h3>${q.ok ? esc(q.praise) : '정답:'}</h3>
       ${answerHtml(it)}
+      ${(x => x ? `<div class="diff">${x}</div>` : '')(diffHtml(q))}
       ${accentMissed(q) ? '<p class="ko note">✏️ 정답 처리했지만 악센트가 빠졌어요. 시험에선 감점이니 위 철자를 확인하세요.</p>' : ''}
       ${it.ko ? `<p class="ko">${escBr(it.ko)}</p>` : ''}
       ${it.note ? `<p class="ko note">💡 ${escBr(it.note)}</p>` : ''}
-      ${!q.ok && g.tip ? `<p class="tip"><b>${esc(g.name)}</b>${escBr(g.tip)}</p>` : ''}
+      ${it.tip ? `<p class="tip"><b>풀이</b>${escBr(it.tip)}</p>` // 문항별 풀이가 있는 세트에서는 묶음 공통 해설을 오답 화면에 쓰지 않는다
+        : !q.ok && g.tip && !set.items.some(x => x.tip) ? `<p class="tip"><b>${esc(g.name)}</b>${escBr(g.tip)}</p>` : ''}
       ${!q.ok && !q.skipped ? `<button class="linkbtn" data-act="override">내 답도 맞아요 → 정답 처리</button>` : ''}
     </div></div>
     <button class="btn ${q.ok ? '' : 'red'}" id="nextBtn" data-act="next">계속</button>

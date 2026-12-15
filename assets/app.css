@@ -328,3 +328,11 @@ svg{flex:none}
 .slot-label{margin:12px 0 0;font-size:.85rem;font-weight:800;color:var(--muted)}
 /* 타일을 다시 누르면 빠지도록 사용한 타일도 누를 수 있게 */
 .pool.hint .tile.used{pointer-events:auto}
+
+/* 오답 비교 */
+.diff{margin:8px 0;padding:10px 12px;border-radius:12px;background:var(--bg);color:var(--ink);font-size:.95rem;font-weight:700}
+.diff p{margin:0}
+.diff .dline{margin:4px 0 0;font-size:1.05rem;line-height:1.7}
+.diff .dline + p{margin-top:8px}
+.diff ins{text-decoration:none;color:var(--green-t);border-bottom:3px solid var(--green)}
+.diff del{color:var(--red-t)}

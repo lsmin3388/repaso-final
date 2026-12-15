@@ -180,7 +180,7 @@
     ]
    ],
    "star": "20-2 · 22-1 · 22-2",
-   "note": "oír 변화: oigo, oyes, oye, oímos, oís, oyen. 교재 p.85 Oigo cantar a Marta."
+   "tip": "듣다 + 원형 + a + 사람: oyen cantar a Marta. mis padres는 복수라 oyen. (oír: oigo, oyes, oye, oímos, oís, oyen)"
   },
   {
    "id": "q13",
@@ -195,7 +195,7 @@
     ]
    ],
    "star": "26-1",
-   "note": "교재 p.130 Oigo cantar a María."
+   "tip": "듣다 + 원형 + a + 사람: oigo cantar a María. oír의 1인칭은 oigo."
   },
   {
    "id": "q43",
@@ -207,7 +207,8 @@
      "Mis padres ven a Marta cantar."
     ]
    ],
-   "src": "예상"
+   "src": "예상",
+   "tip": "보다 + 원형 + a + 사람: ven cantar a Marta. mis padres는 복수라 ven."
   },
   {
    "id": "q15",
@@ -219,7 +220,7 @@
     ]
    ],
    "star": "23-2",
-   "note": "familia는 단수 → desayuna. 교재 p.105 작문 5)"
+   "tip": "mi familia는 \"가족들\"이어도 단수라 desayuna. \"나 없이\"는 sin mí."
   },
   {
    "id": "q14",
@@ -231,7 +232,7 @@
     ]
    ],
    "star": "23-1 · 23겨울",
-   "note": "sin mí — mí 강세!"
+   "tip": "mis padres는 복수라 desayunan. \"나 없이\"는 sin mí."
   },
   {
    "id": "q16",
@@ -243,7 +244,8 @@
      "Mi familia va a ir de viaje sin mí."
     ]
    ],
-   "star": "24겨울"
+   "star": "24겨울",
+   "tip": "\"~할 것이다\"는 ir a + 원형이라 va 뒤에 a가 꼭 들어간다: va a viajar. mi familia는 단수라 va, \"나 빼고\"는 sin mí."
   },
   {
    "id": "q17",
@@ -255,7 +257,7 @@
     ]
    ],
    "star": "23-1 · 24-2 · 25-1",
-   "note": "\"동생과 나\" = nosotros → nos. 책들(복수) → gustan. a mí 강세."
+   "tip": "\"동생과 나에게\"는 a mi hermano y a mí, 둘을 합치면 \"우리\"라서 nos. 좋아하는 것(los libros)이 복수라 gustan."
   },
   {
    "id": "q18",
@@ -272,7 +274,7 @@
     ]
    ],
    "star": "26-1",
-   "note": "cada mañana = todas las mañanas. 교재 p.91 3번 7)"
+   "tip": "camarero는 3인칭 단수라 abre. \"아침마다\"는 cada mañana 또는 todas las mañanas."
   },
   {
    "id": "q19",
@@ -286,7 +288,7 @@
     ]
    ],
    "star": "23-1",
-   "note": "tener que + 원형. abrir는 원형 그대로."
+   "tip": "\"~해야 한다\"는 tener que + 원형: tiene que abrir. \"아침 9시에\"는 a las nueve de la mañana."
   },
   {
    "id": "q44",
@@ -299,7 +301,8 @@
     ]
    ],
    "star": "24-2",
-   "note": "후기에는 \"나는 ~시에 문을 연다\"로만 적혀 있어서, 8시는 족보정리 파일을 따랐어요."
+   "note": "후기에는 \"나는 ~시에 문을 연다\"로만 적혀 있어서, 8시는 족보정리 파일을 따랐어요.",
+   "tip": "abrir의 1인칭은 abro. \"8시에\"는 a las ocho."
   },
   {
    "id": "q20",
@@ -312,7 +315,7 @@
     ]
    ],
    "star": "23-1",
-   "note": "\"수요일에\" = el miércoles. 교재 p.116 (9) Mi amigo chileno llega a Corea el miércoles."
+   "tip": "\"수요일에\"는 전치사 없이 el miércoles. \"학교에 도착하다\"는 llegar a la escuela."
   },
   {
    "id": "q21",
@@ -323,7 +326,8 @@
      "Mi amigo llega el miércoles."
     ]
    ],
-   "star": "22-1"
+   "star": "22-1",
+   "tip": "\"수요일에\"는 전치사 없이 el miércoles. mi amigo는 단수라 llega."
   },
   {
    "id": "q10",
@@ -343,7 +347,7 @@
    ],
    "star": "25겨울",
    "ko": "작문 + 해석 문제",
-   "note": "~할 예정 = ir a + 원형. 순서: el 요일 + 날짜 de 월 + a las 시 + de la tarde/noche."
+   "tip": "\"~할 예정이다\"는 ir a + 원형: va a llegar. 순서는 el 요일 + 날짜 de 월 + a las 시. 8시 45분은 ocho y cuarenta y cinco 또는 nueve menos cuarto."
   },
   {
    "id": "q22",
@@ -356,7 +360,7 @@
     ]
    ],
    "star": "23-2 · 24겨울",
-   "note": "saber + 원형 = ~할 줄 안다. 1인칭 sé 강세(se와 구별)."
+   "tip": "saber + 원형 = ~할 줄 안다. 1인칭은 sé, 뒤의 hablar는 원형 그대로."
   },
   {
    "id": "q23",
@@ -367,7 +371,8 @@
      "Pedro sabe hablar español."
     ]
    ],
-   "star": "25-1"
+   "star": "25-1",
+   "tip": "saber + 원형 = ~할 줄 안다. Pedro는 3인칭 단수라 sabe, 뒤의 hablar는 원형 그대로."
   },
   {
    "id": "q24",
@@ -382,7 +387,7 @@
     ]
    ],
    "star": "23-1",
-   "note": "교재 p.84 Esta noche vamos a ir de copas (tapas) en el centro."
+   "tip": "\"~할 예정이다\"는 ir a + 원형, \"놀러 가다\"는 ir de copas(tapas). 합치면 ustedes van a ir de copas."
   },
   {
    "id": "q25",
@@ -409,7 +414,7 @@
     ]
    ],
    "star": "23-2",
-   "note": "ir de copas / ir de tapas = 놀러 가다(한잔하러). 23-2 후기: \"ir de~ 뭐 있는지 알아 두세요\""
+   "tip": "\"놀러 가다\"는 ir de copas(tapas). 나는 → voy de copas. voy a ir de copas도 된다."
   },
   {
    "id": "q26",
@@ -422,7 +427,7 @@
     ]
    ],
    "star": "23-1",
-   "note": "사람 목적어 → conocer + a. 교재 p.133 7) Vosotros no conocéis a los invitados."
+   "tip": "사람을 알다·모르다는 conocer a + 사람이라 a los invitados. Isabel은 단수라 conoce."
   },
   {
    "id": "q27",
@@ -439,7 +444,7 @@
     ]
    ],
    "star": "22-1",
-   "note": "conocer 1인칭 conozco. \"저\" = aquella."
+   "tip": "conocer의 1인칭은 conozco. 사람 앞에 a, \"저 (여학생)\"는 aquella."
   },
   {
    "id": "q28",
@@ -452,7 +457,7 @@
     ]
    ],
    "star": "22-1",
-   "note": "사역: hacer + 원형 + a 사람. 교재 p.84"
+   "tip": "\"~에게 …을 시키다\"는 hacer + 원형 + a + 사람: hacen estudiar a los estudiantes."
   },
   {
    "id": "q42",
@@ -463,7 +468,8 @@
    ],
    "star": "24-2",
    "ko": "엄마는 내 동생에게 그의 방을 청소하게 시킨다.",
-   "note": "사역 hacer 뒤는 원형 그대로. 후기의 su cuadro는 su cuarto(방)의 오타. 교재 p.84 La madre hace limpiar su cuarto a la hija."
+   "note": "후기의 su cuadro는 su cuarto(방)의 오타예요.",
+   "tip": "\"시키다\"의 hacer 뒤에 오는 동사는 원형 그대로 둔다. 뜻: 엄마는 내 동생에게 방 청소를 시킨다."
   },
   {
    "id": "q30",
@@ -475,7 +481,8 @@
      "Yo tengo que estudiar español."
     ]
    ],
-   "star": "23-1"
+   "star": "23-1",
+   "tip": "\"~해야 한다\"는 tener que + 원형. 나는 → tengo que estudiar."
   },
   {
    "id": "q31",
@@ -487,7 +494,8 @@
      "Nosotros tenemos que estudiar."
     ]
    ],
-   "star": "24-2"
+   "star": "24-2",
+   "tip": "\"~해야 한다\"는 tener que + 원형. 우리는 → tenemos que estudiar."
   },
   {
    "id": "q29",
@@ -499,7 +507,7 @@
     ]
    ],
    "star": "23-1",
-   "note": "no + 동사 + nada (이중 부정)."
+   "tip": "\"아무것도 ~않다\"는 no + 동사 + nada. Juan은 단수라 tiene."
   },
   {
    "id": "q9",
@@ -512,7 +520,8 @@
      "Hace frío y viento."
     ]
    ],
-   "star": "23-1"
+   "star": "23-1",
+   "tip": "춥다는 hace frío, 바람이 분다는 hace viento. 둘 다 hacer를 쓴다."
   },
   {
    "id": "q7",
@@ -525,7 +534,8 @@
      "Estamos a treinta de abril."
     ]
    ],
-   "star": "23-1"
+   "star": "23-1",
+   "tip": "날짜는 Hoy es (el) 숫자 de 월. Estamos a treinta de abril도 같은 뜻이다."
   },
   {
    "id": "q4",
@@ -537,7 +547,8 @@
      "Ahora son las cuatro y diecisiete de la tarde."
     ]
    ],
-   "star": "23-1"
+   "star": "23-1",
+   "tip": "2시부터는 Son las. 17분은 y diecisiete, \"오후\"는 de la tarde."
   },
   {
    "id": "q3",
@@ -553,7 +564,8 @@
      "Ahora son las tres y quince."
     ]
    ],
-   "star": "23-1"
+   "star": "23-1",
+   "tip": "15분은 y cuarto와 y quince 두 가지. 3시라서 Son las tres."
   },
   {
    "id": "q32",
@@ -563,7 +575,8 @@
     "a la coreana"
    ],
    "star": "23-1",
-   "note": "23-1 후기 1건. 교재 p.119~120(사진 없음)에서 확인하세요."
+   "note": "23-1 후기 1건. 교재 p.119~120(사진 없음)에서 확인하세요.",
+   "tip": "\"~식으로\"는 a la + 형용사 여성형: a la coreana."
   },
   {
    "id": "q33",
@@ -573,7 +586,8 @@
     "por lo general"
    ],
    "star": "23-1",
-   "note": "23-1 후기 1건. 교재 p.119~120(사진 없음)에서 확인하세요."
+   "note": "23-1 후기 1건. 교재 p.119~120(사진 없음)에서 확인하세요.",
+   "tip": "por lo general = 보통, 일반적으로."
   },
   {
    "id": "q34",
@@ -583,7 +597,8 @@
     "a Daegu"
    ],
    "star": "23-1",
-   "note": "23-1 후기 1건. 교재 p.119~120(사진 없음)에서 확인하세요."
+   "note": "23-1 후기 1건. 교재 p.119~120(사진 없음)에서 확인하세요.",
+   "tip": "\"~로, ~에\"처럼 방향을 나타내는 전치사는 a."
   },
   {
    "id": "q35",
@@ -593,7 +608,8 @@
     "entre el libro y el lápiz"
    ],
    "star": "23-1",
-   "note": "23-1 후기 1건. 교재 p.119~120(사진 없음)에서 확인하세요."
+   "note": "23-1 후기 1건. 교재 p.119~120(사진 없음)에서 확인하세요.",
+   "tip": "\"A와 B 사이\"는 entre A y B. 남성 명사라 el libro, el lápiz."
   },
   {
    "id": "q45",
@@ -605,8 +621,8 @@
    ],
    "ko": "그녀들은 누구에 대해 말하니? 나에 대해? — 아니. 너가 아니라 후안에 대해 말해.",
    "star": "26-1",
-   "note": "no A sino B = A가 아니라 B. 전치사 de 뒤 2인칭 단수는 ti(강세 없음).",
-   "inst": "빈칸에 알맞은 전치격 인칭대명사 및 직·간접 목적격 대명사를 쓰시오."
+   "inst": "빈칸에 알맞은 전치격 인칭대명사 및 직·간접 목적격 대명사를 쓰시오.",
+   "tip": "no A sino B = A가 아니라 B. \"너에 대해서\"는 de ti. 질문의 de mí(나)에 답하는 말이라 ti(너)가 된다."
   },
   {
    "id": "q46",
@@ -621,8 +637,8 @@
    ],
    "ko": "부모님께 소파를 사 드리고 싶니? — 응, 다음 주에 사 드릴 거야.",
    "star": "26-1",
-   "note": "les + lo → se lo, 원형 뒤에 붙여 comprárselo (강세 표시).",
-   "inst": "빈칸에 알맞은 전치격 인칭대명사 및 직·간접 목적격 대명사를 쓰시오."
+   "inst": "빈칸에 알맞은 전치격 인칭대명사 및 직·간접 목적격 대명사를 쓰시오.",
+   "tip": "les(부모님께) + lo(소파) → se lo. 원형 뒤에 붙여 써서 comprárselo."
   },
   {
    "id": "q47",
@@ -636,7 +652,8 @@
    ],
    "ko": "로페스 교수님은 제3과를 설명한다.",
    "star": "26-1",
-   "inst": "다음 문장에서 목적어에 해당하는 단어를 대명사로 바꾸어 문장을 다시 쓰시오."
+   "inst": "다음 문장에서 목적어에 해당하는 단어를 대명사로 바꾸어 문장을 다시 쓰시오.",
+   "tip": "la tercera lección은 여성 단수라 la. 활용된 동사 explica 바로 앞에 둔다."
   },
   {
    "id": "q48",
@@ -650,7 +667,8 @@
    ],
    "ko": "우편배달부는 나에게 소포를 전해 준다.",
    "star": "26-1",
-   "inst": "다음 문장에서 목적어에 해당하는 단어를 대명사로 바꾸어 문장을 다시 쓰시오."
+   "inst": "다음 문장에서 목적어에 해당하는 단어를 대명사로 바꾸어 문장을 다시 쓰시오.",
+   "tip": "un paquete는 남성 단수라 lo. 간접(me) → 직접(lo) 순서로 동사 앞에 둔다: me lo entrega."
   },
   {
    "id": "q49",
@@ -665,7 +683,8 @@
    ],
    "ko": "마르타는 너에게 향수를 주고 싶어 한다.",
    "star": "26-1",
-   "inst": "다음 문장에서 목적어에 해당하는 단어를 대명사로 바꾸어 문장을 다시 쓰시오."
+   "inst": "다음 문장에서 목적어에 해당하는 단어를 대명사로 바꾸어 문장을 다시 쓰시오.",
+   "tip": "un perfume은 남성 단수라 lo. te lo를 quiere 앞에 두거나, 원형 뒤에 붙여 dártelo."
   },
   {
    "id": "q50",
@@ -680,8 +699,8 @@
    ],
    "ko": "나는 물을 마시고 싶다.",
    "star": "26-1",
-   "note": "agua는 여성 명사(el agua) → la",
-   "inst": "다음 문장에서 목적어에 해당하는 단어를 대명사로 바꾸어 문장을 다시 쓰시오."
+   "inst": "다음 문장에서 목적어에 해당하는 단어를 대명사로 바꾸어 문장을 다시 쓰시오.",
+   "tip": "agua는 el agua라고 쓰지만 여성 명사라 la. quiero 앞에 두거나 원형 뒤에 붙여 tomarla."
   },
   {
    "id": "q51",
@@ -695,8 +714,8 @@
     ]
    ],
    "star": "26-1",
-   "note": "~하려고 한다 = ir a + 원형, 몇 시에 = a las.",
-   "inst": "다음 문장을 스페인어로 작문하시오."
+   "inst": "다음 문장을 스페인어로 작문하시오.",
+   "tip": "\"~하려고 한다\"는 ir a + 원형: va a ir. \"오후 3시에\"는 a las tres de la tarde."
   },
   {
    "id": "q52",
@@ -709,8 +728,9 @@
     ]
    ],
    "star": "22-1 · 23-1 · 25겨울 · 26-1",
-   "note": "\"수요일에\"는 el miércoles (전치사 없이 el). 시험에선 chileno → mexicano, Corea → 학교·도서관으로 바뀌어 나왔다.",
-   "inst": "다음 문장을 스페인어로 작문하시오."
+   "note": "시험에는 chileno가 mexicano로, Corea가 학교·도서관으로 바뀌어 나왔어요.",
+   "inst": "다음 문장을 스페인어로 작문하시오.",
+   "tip": "\"수요일에\"는 전치사 없이 el miércoles. \"한국에 도착하다\"는 llegar a Corea."
   },
   {
    "id": "q53",
@@ -724,8 +744,8 @@
     ]
    ],
    "star": "26-1",
-   "note": "맑다는 hace가 아니라 está despejado.",
-   "inst": "다음 문장을 스페인어로 작문하시오."
+   "inst": "다음 문장을 스페인어로 작문하시오.",
+   "tip": "날씨가 좋다는 hace buen tiempo, 맑다는 hace가 아니라 está despejado."
   },
   {
    "id": "q54",
@@ -739,8 +759,9 @@
     ]
    ],
    "star": "26-1 · 23-1 · 22-1",
-   "note": "시험에는 '이사벨은 손님들을 모른다' → Isabel no conoce a los invitados. 사람 앞 a 필수.",
-   "inst": "다음 문장을 스페인어로 작문하시오."
+   "note": "시험에는 \"이사벨은 손님들을 모른다\"로 나왔어요: Isabel no conoce a los invitados.",
+   "inst": "다음 문장을 스페인어로 작문하시오.",
+   "tip": "사람을 모르다는 no conocer a + 사람. vosotros는 conocéis."
   },
   {
    "id": "q55",
@@ -751,7 +772,8 @@
     "hablan"
    ],
    "ko": "그들은 한국어와 스페인어를 말한다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "-ar 규칙동사, ellos → -an: hablan."
   },
   {
    "id": "q56",
@@ -762,7 +784,8 @@
     "toma"
    ],
    "ko": "후안은 점심을 먹는다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "-ar 규칙동사, Juan(3인칭 단수) → -a: toma."
   },
   {
    "id": "q57",
@@ -773,7 +796,8 @@
     "viven"
    ],
    "ko": "선생님들은 기숙사에 산다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "-ir 규칙동사, los maestros(복수) → -en: viven."
   },
   {
    "id": "q58",
@@ -785,7 +809,7 @@
    ],
    "ko": "그 가수는 훌륭한 목소리를 가지고 있다.",
    "star": "26-1",
-   "note": "tener는 불규칙: tengo, tienes, tiene, tenemos, tenéis, tienen. tene(X)"
+   "tip": "tener는 불규칙(e→ie), ese cantante(단수) → tiene. 1인칭만 tengo."
   },
   {
    "id": "q59",
@@ -796,7 +820,8 @@
     "temo"
    ],
    "ko": "나는 여자들을 무서워한다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "-er 규칙동사, yo → -o: temo."
   },
   {
    "id": "q60",
@@ -807,7 +832,8 @@
     "asisten"
    ],
    "ko": "학생들은 수업에 참석한다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "-ir 규칙동사, los alumnos(복수) → -en: asisten."
   },
   {
    "id": "q61",
@@ -819,7 +845,7 @@
    ],
    "ko": "너는 몇 살이니?",
    "star": "26-1",
-   "note": "tú → tienes. tenes(X)"
+   "tip": "주어 tú가 뒤에 있다. tener는 불규칙(e→ie), tú → tienes."
   },
   {
    "id": "q62",
@@ -830,7 +856,8 @@
     "vemos"
    ],
    "ko": "우리는 매일 밤 텔레비전을 본다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "ver: veo, ves, ve, vemos, veis, ven. nosotros → vemos."
   },
   {
    "id": "q63",
@@ -842,7 +869,7 @@
    ],
    "ko": "다니엘과 너는 기타를 칠 수 있다.",
    "star": "26-1",
-   "note": "Daniel y tú = vosotros → podéis (강세 필수)"
+   "tip": "Daniel y tú = 너희(vosotros) → podéis. vosotros는 어간이 안 바뀐다."
   },
   {
    "id": "q64",
@@ -854,7 +881,7 @@
    ],
    "ko": "당신들은 무엇을 마시고 싶습니까?",
    "star": "26-1",
-   "note": "querer는 불규칙: quiero, quieres, quiere, queremos, queréis, quieren. queren(X)"
+   "tip": "주어 ustedes가 뒤에 있다. querer는 e→ie, ustedes → quieren."
   },
   {
    "id": "q65",
@@ -866,7 +893,7 @@
    ],
    "ko": "당신들은 라틴어를 공부해야 한다.",
    "star": "26-1",
-   "note": "tener que 뒤는 원형 그대로. estudian(X)"
+   "tip": "tener que 뒤의 동사는 원형 그대로: estudiar."
   },
   {
    "id": "q66",
@@ -878,7 +905,7 @@
    ],
    "ko": "내 친구들은 덥다.",
    "star": "26-1",
-   "note": "tener calor = 덥다. tenen(X)"
+   "tip": "mis amigas(복수) → tienen. tener calor = 덥다."
   },
   {
    "id": "q67",
@@ -889,7 +916,8 @@
     "busca"
    ],
    "ko": "어머니는 자동차 열쇠를 찾는다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "-ar 규칙동사, la madre(단수) → -a: busca."
   },
   {
    "id": "q68",
@@ -901,7 +929,7 @@
    ],
    "ko": "나는 내 아이들에게 공부를 시킨다.",
    "star": "26-1",
-   "note": "hacer + 원형 + a 사람 = ~에게 ~시키다. hacer 1인칭은 hago. haco(X)"
+   "tip": "hacer의 1인칭은 hago. hacer + 원형 + a 사람 = ~에게 시키다."
   },
   {
    "id": "q69",
@@ -912,7 +940,8 @@
     "llegan"
    ],
    "ko": "회사원들은 회의에 제시간에 도착한다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "-ar 규칙동사, los oficinistas(복수) → -an: llegan."
   },
   {
    "id": "q70",
@@ -923,7 +952,8 @@
     "decide"
    ],
    "ko": "교수님은 시험 날짜를 정한다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "-ir 규칙동사, el profesor(단수) → -e: decide."
   },
   {
    "id": "q71",
@@ -934,7 +964,8 @@
     "va"
    ],
    "ko": "루이스는 이번 여름에 어디에 가니?",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "ir: voy, vas, va, vamos, vais, van. 주어는 뒤의 Luis(단수) → va."
   },
   {
    "id": "q72",
@@ -945,7 +976,8 @@
     "aprenden"
    ],
    "ko": "아이들은 역사와 수학을 배운다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "-er 규칙동사, los chicos(복수) → -en: aprenden."
   },
   {
    "id": "q73",
@@ -956,7 +988,8 @@
     "tienen"
    ],
    "ko": "변호사들은 그들의 의뢰인을 변호해야 한다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "los abogados(복수) → tienen. tener que + 원형 = ~해야 한다."
   },
   {
    "id": "q74",
@@ -968,7 +1001,7 @@
    ],
    "ko": "여행자들은 언제 국립박물관에 갈 예정이니?",
    "star": "26-1",
-   "note": "ir a + 원형(~할 예정). 주어는 뒤에 있는 los viajeros(복수) → van"
+   "tip": "주어는 뒤에 있는 los viajeros(복수) → van. ir a + 원형 = ~할 것이다."
   },
   {
    "id": "q75",
@@ -979,7 +1012,8 @@
     "pienso"
    ],
    "ko": "나는 너를 생각한다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "pensar는 e→ie. yo → pienso."
   },
   {
    "id": "q76",
@@ -990,7 +1024,8 @@
     "sienten"
    ],
    "ko": "아이들은 큰 개 때문에 겁을 먹는다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "sentir는 e→ie. los chicos(복수) → sienten."
   },
   {
    "id": "q77",
@@ -1001,7 +1036,8 @@
     "calienta"
    ],
    "ko": "불이 냄비를 데운다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "calentar는 e→ie. el fuego(단수) → calienta."
   },
   {
    "id": "q78",
@@ -1012,7 +1048,8 @@
     "confiesan"
    ],
    "ko": "가톨릭 신자들은 신부님들에게 자신의 죄를 고백한다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "confesar는 e→ie. los católicos(복수) → confiesan."
   },
   {
    "id": "q79",
@@ -1023,7 +1060,8 @@
     "cuelga"
    ],
    "ko": "마르타는 전화를 끊는다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "colgar는 o→ue. Marta(단수) → cuelga."
   },
   {
    "id": "q80",
@@ -1035,7 +1073,7 @@
    ],
    "ko": "너희들은 일요일마다 농구를 한다.",
    "star": "26-1",
-   "note": "jugar는 u→ue 동사지만 vosotros는 어간 그대로 jugáis."
+   "tip": "jugar는 u→ue로 바뀌지만, vosotros는 어간이 그대로라 jugáis."
   },
   {
    "id": "q81",
@@ -1047,7 +1085,7 @@
    ],
    "ko": "한국 국민은 5년마다 대통령을 선출한다.",
    "star": "26-1",
-   "note": "elegir: e→i. 1인칭만 elijo(g→j)."
+   "tip": "elegir는 e→i. el pueblo(단수) → elige. 1인칭만 elijo."
   },
   {
    "id": "q82",
@@ -1058,7 +1096,8 @@
     "puedes"
    ],
    "ko": "너는 생일 선물로 아버지께 무엇을 부탁할 수 있니?",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "poder는 o→ue. 주어 tú가 뒤에 있다 → puedes."
   },
   {
    "id": "q83",
@@ -1069,7 +1108,8 @@
     "llueve"
    ],
    "ko": "여름에는 한 시기에 비가 많이 온다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "llover는 o→ue. 날씨 동사는 항상 3인칭 단수 → llueve."
   },
   {
    "id": "q84",
@@ -1080,7 +1120,8 @@
     "almuerzas"
    ],
    "ko": "어이, 페드로! 너는 몇 시에 점심을 먹니?",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "almorzar는 o→ue. 주어 tú가 뒤에 있다 → almuerzas."
   },
   {
    "id": "q85",
@@ -1091,7 +1132,8 @@
     "prefiero"
    ],
    "ko": "나는 차보다 커피를 더 좋아한다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "preferir는 e→ie. yo → prefiero."
   },
   {
    "id": "q86",
@@ -1102,7 +1144,8 @@
     "atiende"
    ],
    "ko": "집주인이 손님들을 대접한다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "atender는 e→ie. 주어는 el dueño(단수) → atiende."
   },
   {
    "id": "q87",
@@ -1113,7 +1156,8 @@
     "recuerdan"
    ],
    "ko": "대학 친구들이 나를 기억한다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "recordar는 o→ue. 주어는 los amigos(복수) → recuerdan. me는 목적어다."
   },
   {
    "id": "q88",
@@ -1124,7 +1168,8 @@
     "muestras"
    ],
    "ko": "너는 그것을 네 동생에게 보여 준다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "mostrar는 o→ue. tú → muestras."
   },
   {
    "id": "q89",
@@ -1136,7 +1181,7 @@
    ],
    "ko": "후안은 자기도 모르게 웃는다.",
    "star": "26-1",
-   "note": "reír: e→i, 강세 표시(río, ríes, ríe, reímos, reís, ríen)."
+   "tip": "reír는 e→i. Juan(단수) → ríe. (río, ríes, ríe, reímos, reís, ríen)"
   },
   {
    "id": "q90",
@@ -1147,7 +1192,8 @@
     "encuentran"
    ],
    "ko": "그들은 밤에 빈 택시를 찾는다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "encontrar는 o→ue. ellos → encuentran."
   },
   {
    "id": "q91",
@@ -1160,7 +1206,7 @@
    ],
    "ko": "내 말 잘 안 들리니? 응, 잘 들려.",
    "star": "26-1",
-   "note": "oír: oigo, oyes, oye, oímos, oís, oyen."
+   "tip": "oír: oigo, oyes, oye, oímos, oís, oyen. 첫 칸은 tú → oyes, 둘째 칸은 \"나\"라서 oigo."
   },
   {
    "id": "q92",
@@ -1171,7 +1217,8 @@
     "prefieres"
    ],
    "ko": "너는 무엇을 더 좋아하니, 커피 아니면 차?",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "preferir는 e→ie. 주어 tú가 뒤에 있다 → prefieres."
   },
   {
    "id": "q93",
@@ -1183,7 +1230,7 @@
    ],
    "ko": "그녀는 집에 가려고 곧은 길을 따라간다.",
    "star": "26-1",
-   "note": "seguir: e→i. 1인칭만 sigo(gu→g)."
+   "tip": "seguir는 e→i. ella → sigue. 1인칭만 sigo."
   },
   {
    "id": "q94",
@@ -1195,7 +1242,7 @@
    ],
    "ko": "소녀들은 파티에서 다시 춤을 춘다.",
    "star": "26-1",
-   "note": "volver a + 원형 = 다시 ~하다."
+   "tip": "volver는 o→ue. las chicas(복수) → vuelven. volver a + 원형 = 다시 ~하다."
   },
   {
    "id": "q95",
@@ -1207,7 +1254,7 @@
    ],
    "ko": "나는 책 읽는 것을 좋아한다.",
    "star": "26-1",
-   "note": "전치격 mí는 강세 필수(mi는 소유형용사)."
+   "tip": "me gusta의 me를 강조하는 말은 a mí."
   },
   {
    "id": "q96",
@@ -1218,7 +1265,8 @@
     "le"
    ],
    "ko": "네 친구는 신선한 과일을 좋아한다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "a tu amigo(3인칭 단수)를 받는 대명사는 le."
   },
   {
    "id": "q97",
@@ -1232,7 +1280,8 @@
     ]
    ],
    "ko": "우리는 한국 노래를 정말 좋아한다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "nos를 강조하는 말은 a nosotros(여자들끼리면 a nosotras)."
   },
   {
    "id": "q98",
@@ -1243,7 +1292,8 @@
     "duele"
    ],
    "ko": "머리가 아프세요? 왜 의사한테 가 보지 않으세요?",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "doler(아프다)는 gustar처럼 쓴다. 아픈 곳 la cabeza가 단수라 duele."
   },
   {
    "id": "q99",
@@ -1254,7 +1304,8 @@
     "conozco"
    ],
    "ko": "나는 새 코치를 안다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "al nuevo entrenador처럼 사람을 아는 것은 conocer. 1인칭은 conozco."
   },
   {
    "id": "q100",
@@ -1265,7 +1316,8 @@
     "importa"
    ],
    "ko": "그들에게는 이 프로젝트가 매우 중요하다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "importar(중요하다)는 gustar처럼 쓴다. este proyecto가 단수라 importa."
   },
   {
    "id": "q101",
@@ -1276,7 +1328,8 @@
     "sé"
    ],
    "ko": "나는 페드로가 내일 언제 집에 가는지 안다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "\"언제 가는지\"라는 정보를 아는 것은 saber. 1인칭은 sé."
   },
   {
    "id": "q102",
@@ -1287,7 +1340,8 @@
     "apetece"
    ],
    "ko": "뭐 마시고 싶어? 내가 살게.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "apetecer(당기다, 먹고 싶다)는 gustar처럼 쓴다. \"뭐 마시고 싶어?\"라는 뜻이라 apetece."
   },
   {
    "id": "q103",
@@ -1299,7 +1353,7 @@
    ],
    "ko": "당신은 멕시코 음식을 요리할 줄 아세요?",
    "star": "26-1",
-   "note": "saber + 원형 = ~할 줄 안다."
+   "tip": "saber + 원형 = ~할 줄 안다. Ud.(usted) → sabe."
   },
   {
    "id": "q104",
@@ -1310,7 +1364,8 @@
     "conocemos"
    ],
    "ko": "네, 우리는 그 도시에 살아서 그곳을 압니다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "도시를 가 봐서 아는 것은 conocer. nosotros → conocemos."
   },
   {
    "id": "q105",
@@ -1324,7 +1379,8 @@
     ]
    ],
    "ko": "부모님은 매일 딸이 피아노 치는 것을 듣는다(본다).",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "지각동사(듣다·보다) + 원형 + a 사람. los padres(복수) → oyen 또는 ven."
   },
   {
    "id": "q106",
@@ -1338,7 +1394,8 @@
     ]
    ],
    "ko": "아이들은 다른 아이들이 싸우는 것을 본다(듣는다).",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "지각동사(보다·듣다) + 원형 + a 사람. los niños(복수) → ven 또는 oyen."
   },
   {
    "id": "q107",
@@ -1349,7 +1406,8 @@
     "saben"
    ],
    "ko": "한국에 있는 외국인들은 한국인들이 어떻게 인사하는지 안다.",
-   "star": "26-1"
+   "star": "26-1",
+   "tip": "\"어떻게 인사하는지\"라는 정보를 아는 것은 saber. los extranjeros(복수) → saben."
   },
   {
    "id": "q108",
@@ -1361,7 +1419,7 @@
    ],
    "ko": "이 수프는 버섯 맛이 난다.",
    "star": "26-1",
-   "note": "saber a + 명사 = ~맛이 나다."
+   "tip": "saber a + 명사 = ~맛이 나다. esta sopa(단수) → sabe."
   },
   {
    "id": "q109",
@@ -1373,7 +1431,7 @@
    ],
    "ko": "내 학생들에게는 스페인 여행까지 사흘이 남았다.",
    "star": "26-1",
-   "note": "faltar는 gustar류: 사람(a mis alumnos)은 간접목적대명사 les로 받는다. 주어 tres días가 복수라 faltan."
+   "tip": "faltar(남다, 모자라다)는 gustar처럼 쓴다. a mis alumnos(복수)를 받는 대명사는 les."
   },
   {
    "id": "q110",
@@ -1387,7 +1445,8 @@
      "¿Qué hora tienes?"
     ]
    ],
-   "star": "25겨울"
+   "star": "25겨울",
+   "tip": "시간을 물을 때는 단수로 ¿Qué hora es? ¿Tienes hora?도 같은 뜻이다."
   },
   {
    "id": "q1",
@@ -1400,7 +1459,7 @@
     ]
    ],
    "star": "25겨울",
-   "note": "질문: ¿Qué hora es (ahora)? 답은 문장 전체로."
+   "tip": "2시부터는 Son las + 시 + y + 분: Son las diez y cinco."
   },
   {
    "id": "q111",
@@ -1410,7 +1469,8 @@
     "Son las cuatro y cuarto.",
     "Son las cuatro y quince."
    ],
-   "src": "예상"
+   "src": "예상",
+   "tip": "15분은 y cuarto와 y quince 두 가지. 4시라서 Son las cuatro."
   },
   {
    "id": "q2",
@@ -1425,7 +1485,7 @@
     ]
    ],
    "star": "25-1",
-   "note": "수업·행사가 \"~시에 있다\"는 es a las. 15분 = y cuarto = y quince."
+   "tip": "수업·행사가 \"몇 시에 있다\"는 Son las가 아니라 es a las. 15분은 y cuarto와 y quince 두 가지."
   },
   {
    "id": "q112",
@@ -1436,7 +1496,7 @@
     "Es la una y treinta."
    ],
    "src": "예상",
-   "note": "1시만 Es la."
+   "tip": "1시만 단수라 Es la una. 반은 y media와 y treinta 두 가지."
   },
   {
    "id": "q113",
@@ -1446,7 +1506,8 @@
     "Son las ocho y cuarenta y cinco.",
     "Son las nueve menos cuarto."
    ],
-   "src": "예상"
+   "src": "예상",
+   "tip": "8시 45분은 \"8시 + 45분\"(ocho y cuarenta y cinco) 또는 \"9시 15분 전\"(nueve menos cuarto)."
   },
   {
    "id": "q114",
@@ -1459,7 +1520,8 @@
     ]
    ],
    "src": "예상",
-   "note": "26-1 후기에 en punto, de la noche가 나왔다고 적혀 있어요."
+   "note": "26-1 후기에 en punto, de la noche가 나왔다고 적혀 있어요.",
+   "tip": "정각은 en punto, 밤은 de la noche. 12시라서 Son las doce."
   },
   {
    "id": "q115",
@@ -1473,7 +1535,8 @@
     ]
    ],
    "inst": "다음 문장을 스페인어로 작문하시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "4시 25분은 las cuatro y veinticinco, \"오후\"는 de la tarde."
   },
   {
    "id": "q116",
@@ -1488,9 +1551,9 @@
      "Ahora son las diez y cincuenta."
     ]
    ],
-   "note": "\"~분 전\" = 다음 시 + menos + 분.",
    "inst": "다음 문장을 스페인어로 작문하시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "\"~분 전\"은 다음 시 + menos + 분: las once menos diez."
   },
   {
    "id": "q117",
@@ -1513,9 +1576,9 @@
      "El examen es desde las dos y treinta hasta las cuatro menos cuarto."
     ]
    ],
-   "note": "~부터 ~까지 = de A a B (= desde las A hasta las B, p.111).",
    "inst": "다음 문장을 스페인어로 작문하시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "\"A부터 B까지\"는 de A a B. 시험 시각은 es로 말한다."
   },
   {
    "id": "q5",
@@ -1527,7 +1590,7 @@
     ]
    ],
    "star": "24-2 · 25겨울",
-   "note": "요일 앞 관사 X. miércoles 강세."
+   "tip": "요일만 말할 때는 관사 없이 Hoy es miércoles."
   },
   {
    "id": "q6",
@@ -1540,7 +1603,8 @@
      "Estamos a quince de agosto."
     ]
    ],
-   "star": "25겨울"
+   "star": "25겨울",
+   "tip": "날짜는 Hoy es (el) 숫자 de 월. Estamos a quince de agosto도 같은 뜻이다."
   },
   {
    "id": "q118",
@@ -1554,7 +1618,8 @@
     ]
    ],
    "star": "22-1",
-   "note": "후기에는 \"4월 며칠\"로만 적혀 있어서, 10일은 족보정리 파일을 따랐어요."
+   "note": "후기에는 \"4월 며칠\"로만 적혀 있어서, 10일은 족보정리 파일을 따랐어요.",
+   "tip": "날짜는 el + 숫자 + de + 월: el diez de abril."
   },
   {
    "id": "q119",
@@ -1573,9 +1638,9 @@
      "Navidad es el veinticinco de diciembre y en diciembre hace frío."
     ]
    ],
-   "note": "월을 부사구로 쓰면 en + 월 (p.112).",
    "inst": "다음 문장을 스페인어로 작문하시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "날짜는 el + 숫자 + de + 월. 춥다는 hace frío."
   },
   {
    "id": "q120",
@@ -1643,7 +1708,8 @@
      "Yo voy a ir a un restaurante el viernes diez de abril a las cinco de la tarde."
     ]
    ],
-   "star": "25-1"
+   "star": "25-1",
+   "tip": "\"~할 예정이다\"는 ir a + 원형: voy a ir. 순서는 el 요일 + 날짜 de 월 + a las 시 + de la tarde."
   },
   {
    "id": "q126",
@@ -1658,7 +1724,8 @@
     ]
    ],
    "star": "25-1",
-   "note": "후기에는 \"~일 ~요일 ~시\"로만 적혀 있어서, 숫자는 족보정리 파일을 따랐어요."
+   "note": "후기에는 \"~일 ~요일 ~시\"로만 적혀 있어서, 숫자는 족보정리 파일을 따랐어요.",
+   "tip": "\"~해야 한다\"는 tener que + 원형: tengo que ir. 순서는 el 요일 + 날짜 de 월 + a las 시 + de la tarde."
   },
   {
    "id": "q127",
@@ -1671,7 +1738,8 @@
     ]
    ],
    "star": "24-2",
-   "note": "후기에는 \"~한다\"로만 적혀 있어서, 동사는 족보정리 파일을 따랐어요."
+   "note": "후기에는 \"~한다\"로만 적혀 있어서, 동사는 족보정리 파일을 따랐어요.",
+   "tip": "\"~할 것이다\"는 ir a + 원형: van a viajar. 순서는 el 요일 + 날짜 de 월 + a las 시 + de la tarde."
   },
   {
    "id": "q41",
@@ -1682,7 +1750,7 @@
    ],
    "star": "25겨울",
    "ko": "그녀는 문을 연다.",
-   "note": "25겨울: \"ella abrir → ella abre\" 올바른 동사 형태로 고치기."
+   "tip": "-ir 규칙동사, ella → -e: abre."
   },
   {
    "id": "q128",
@@ -1692,7 +1760,8 @@
     "hace"
    ],
    "star": "24-2",
-   "note": "후기에 문장 뒷부분이 적혀 있지 않아요."
+   "note": "후기에 문장 뒷부분이 적혀 있지 않아요.",
+   "tip": "Ana는 3인칭 단수라 hace. 1인칭만 hago."
   },
   {
    "id": "q129",
@@ -1704,7 +1773,8 @@
    ],
    "src": "예상",
    "inst": "목적어를 대명사로 바꾸어 문장을 다시 쓰시오.",
-   "note": "25-1 후기에 답 두 개(tengo que dárselo, se lo tengo que dar)가 적혀 있어요."
+   "note": "25-1 후기에 답 두 개(tengo que dárselo, se lo tengo que dar)가 적혀 있어요.",
+   "tip": "le(후안에게) + lo(책) → se lo. tengo 앞에 두거나 원형 뒤에 붙여 dárselo."
   },
   {
    "id": "q130",
@@ -1719,7 +1789,8 @@
    ],
    "ko": "엄마는 내 남동생에게 셔츠를 선물한다.",
    "inst": "다음 문장에서 목적어에 해당하는 단어를 대명사로 바꾸어 문장을 다시 쓰시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "le(동생에게) + la(una camisa, 여성) → se la. 동사 regala 앞에 둔다."
   },
   {
    "id": "q131",
@@ -1734,7 +1805,8 @@
    ],
    "ko": "웨이터는 손님에게 맥주를 내온다.",
    "inst": "다음 문장에서 목적어에 해당하는 단어를 대명사로 바꾸어 문장을 다시 쓰시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "le(손님에게) + la(una cerveza, 여성) → se la. 동사 sirve 앞에 둔다."
   },
   {
    "id": "q132",
@@ -1749,7 +1821,8 @@
    ],
    "ko": "당신들은 오늘 밤 호르헤를 보고 싶어 한다.",
    "inst": "다음 문장에서 목적어에 해당하는 단어를 대명사로 바꾸어 문장을 다시 쓰시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "a Jorge는 남자 한 명이라 lo. quieren 앞에 두거나 원형 뒤에 붙여 verlo."
   },
   {
    "id": "q133",
@@ -1763,9 +1836,9 @@
     ]
    ],
    "ko": "그녀는 남편에게 도끼를 보여 준다.",
-   "note": "hacha는 여성 명사(관사만 el) → la",
    "inst": "다음 문장에서 목적어에 해당하는 단어를 대명사로 바꾸어 문장을 다시 쓰시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "hacha는 el hacha라고 쓰지만 여성 명사라 la. le + la → se la."
   },
   {
    "id": "q134",
@@ -1777,9 +1850,9 @@
     "lo"
    ],
    "ko": "네 차를 동생에게 빌려주니? — 응, 그에게 그것을 빌려줘.",
-   "note": "le + lo → se lo",
    "inst": "빈칸에 알맞은 전치격 인칭대명사 및 직·간접 목적격 대명사를 쓰시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "le(동생에게) + lo(tu coche, 남성) → se lo."
   },
   {
    "id": "q135",
@@ -1792,7 +1865,8 @@
    ],
    "ko": "언제 나에게 진실을 말할 거니? — 너에게 그것을 말하지 않을 거야.",
    "inst": "빈칸에 알맞은 전치격 인칭대명사 및 직·간접 목적격 대명사를 쓰시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "\"너에게\"는 te, la verdad는 여성이라 la. 간접 → 직접 순서로 te la."
   },
   {
    "id": "q136",
@@ -1807,9 +1881,9 @@
     "la"
    ],
    "ko": "이 넥타이 보여 주실 수 있어요? — 바로 보여 드릴게요.",
-   "note": "le(당신에게) + la(corbata) → se la. 정답지는 se / te 둘 다 인정.",
    "inst": "빈칸에 알맞은 전치격 인칭대명사 및 직·간접 목적격 대명사를 쓰시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "le(당신에게) + la(esta corbata, 여성) → se la. 교재 정답지는 첫 칸에 te도 인정한다."
   },
   {
    "id": "q40",
@@ -1823,7 +1897,7 @@
    ],
    "star": "24-2 · 25-2 · 25겨울",
    "ko": "나는 후안을 안다.",
-   "note": "conocer 뒤 사람 → a (de X)."
+   "tip": "사람을 알다는 conocer a + 사람. de를 a로 고친다."
   },
   {
    "id": "q137",
@@ -1833,7 +1907,8 @@
     "No hay nadie en casa."
    ],
    "star": "25겨울",
-   "note": "후기에는 \"alguien → nadie\"만 적혀 있어서, 문장은 족보정리 파일을 따랐어요."
+   "note": "후기에는 \"alguien → nadie\"만 적혀 있어서, 문장은 족보정리 파일을 따랐어요.",
+   "tip": "부정문(no)에서는 alguien(누군가)이 아니라 nadie(아무도)."
   },
   {
    "id": "q138",
@@ -1846,7 +1921,8 @@
     ]
    ],
    "star": "25겨울",
-   "note": "후기에는 \"conocer → saber\"만 적혀 있어서, 문장은 족보정리 파일을 따랐어요."
+   "note": "후기에는 \"conocer → saber\"만 적혀 있어서, 문장은 족보정리 파일을 따랐어요.",
+   "tip": "\"~할 줄 안다\"는 conocer가 아니라 saber + 원형. 1인칭은 sé."
   },
   {
    "id": "q139",
@@ -1858,7 +1934,8 @@
      "Se lo mandas."
     ]
    ],
-   "src": "예상 p.99"
+   "src": "예상 p.99",
+   "tip": "le와 lo는 나란히 못 쓴다. le를 se로 바꿔 se lo."
   },
   {
    "id": "q140",
@@ -1869,7 +1946,8 @@
      "Es la una."
     ]
    ],
-   "src": "예상 p.110"
+   "src": "예상 p.110",
+   "tip": "1시는 단수라 Es la una."
   },
   {
    "id": "q141",
@@ -1880,7 +1958,8 @@
      "Son las dos."
     ]
    ],
-   "src": "예상 p.110"
+   "src": "예상 p.110",
+   "tip": "2시부터는 복수라 Son las dos."
   },
   {
    "id": "q142",
@@ -1891,7 +1970,8 @@
      "¿A qué hora…?"
     ]
    ],
-   "src": "예상 p.111"
+   "src": "예상 p.111",
+   "tip": "\"몇 시에\"는 관사 없이 ¿A qué hora?"
   },
   {
    "id": "q143",
@@ -1904,7 +1984,8 @@
      "Tampoco quiero ir."
     ]
    ],
-   "src": "예상 p.102"
+   "src": "예상 p.102",
+   "tip": "부정문에서 \"~도\"는 también이 아니라 tampoco. tampoco가 동사 앞에 오면 no는 뺀다."
   },
   {
    "id": "q144",
@@ -1915,7 +1996,8 @@
      "Me gustan los libros."
     ]
    ],
-   "src": "예상 p.127"
+   "src": "예상 p.127",
+   "tip": "좋아하는 것(los libros)이 복수라 gustan."
   },
   {
    "id": "q145",
@@ -1926,7 +2008,8 @@
      "Voy contigo."
     ]
    ],
-   "src": "예상 p.97"
+   "src": "예상 p.97",
+   "tip": "con + ti는 contigo로 합쳐 쓴다. (con + mí는 conmigo)"
   },
   {
    "id": "q146",
@@ -1937,7 +2020,8 @@
      "Ningún estudiante viene."
     ]
    ],
-   "src": "예상 p.101"
+   "src": "예상 p.101",
+   "tip": "ninguno는 남성 단수 명사 앞에서 -o가 빠져 ningún이 된다."
   },
   {
    "id": "q36",
@@ -1947,7 +2031,8 @@
     "¡Qué guapa es Marta!"
    ],
    "star": "23-1 · 26-1",
-   "ko": "마르타는 정말 예쁘네!"
+   "ko": "마르타는 정말 예쁘네!",
+   "tip": "muy + 형용사 → ¡Qué + 형용사 + 동사 + 주어!"
   },
   {
    "id": "q37",
@@ -1958,7 +2043,7 @@
    ],
    "star": "19-1 · 23-1 · 26-1",
    "ko": "정말 사람이 많네!",
-   "note": "gente는 여성명사 → cuánta."
+   "tip": "mucha + 명사 → ¡Cuánta + 명사 + 동사! gente가 여성 단수라 cuánta."
   },
   {
    "id": "q38",
@@ -1972,7 +2057,7 @@
    ],
    "star": "23-1 · 26-1",
    "ko": "테레사는 정말 노래를 잘 부르는구나!",
-   "note": "23-1: muy bien → cómo 감탄문."
+   "tip": "동사 + muy bien → ¡Cómo + 동사 + 주어! 또는 ¡Qué bien + 동사 + 주어!"
   },
   {
    "id": "q39",
@@ -1985,7 +2070,8 @@
     ]
    ],
    "star": "26-1",
-   "ko": "필라르는 정말 한국어를 잘하는구나!"
+   "ko": "필라르는 정말 한국어를 잘하는구나!",
+   "tip": "muy bien → ¡Qué bien + 동사 + 주어! 목적어 el coreano는 맨 뒤에 둔다. ¡Cómo habla …!도 된다."
   },
   {
    "id": "q147",
@@ -1998,7 +2084,8 @@
     ]
    ],
    "src": "예상 p.87~88",
-   "ko": "정말 많은 책을 갖고 있네!"
+   "ko": "정말 많은 책을 갖고 있네!",
+   "tip": "muchos + 명사 → ¡Cuántos + 명사 + 동사 + 주어! libros가 남성 복수라 cuántos."
   },
   {
    "id": "q148",
@@ -2011,7 +2098,8 @@
     ]
    ],
    "src": "예상 p.87~88",
-   "ko": "너는 정말 말이 많네!"
+   "ko": "너는 정말 말이 많네!",
+   "tip": "동사 + mucho(많이) → ¡Cuánto + 동사 + 주어!"
   },
   {
    "id": "q149",
@@ -2024,7 +2112,8 @@
     ]
    ],
    "src": "예상 p.87~88",
-   "ko": "정말 덥다!"
+   "ko": "정말 덥다!",
+   "tip": "mucho + 명사 → ¡Qué + 명사 + 동사! calor는 명사라 qué calor."
   },
   {
    "id": "q150",
@@ -2038,7 +2127,8 @@
     ]
    ],
    "src": "예상 p.87~88",
-   "ko": "이 차는 정말 비싸구나!"
+   "ko": "이 차는 정말 비싸구나!",
+   "tip": "muy + 형용사 → ¡Qué + 형용사 + 동사 + 주어! ¡Qué coche tan(más) caro!도 된다."
   },
   {
    "id": "q8",
@@ -2053,7 +2143,7 @@
     ]
    ],
    "star": "25겨울",
-   "note": "맑다 = está despejado(estar), 춥다 = hace frío(hacer)."
+   "tip": "맑다는 está despejado(estar), 춥다는 hace frío(hacer)."
   },
   {
    "id": "q151",
@@ -2072,7 +2162,8 @@
    "ko": "한국의 겨울 날씨는 어때?",
    "note": "자유 답변 — 예시 답안.",
    "inst": "다음 질문에 자유롭게 답변하시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "춥다는 hace frío, 눈이 온다는 nieva, 가끔은 a veces."
   },
   {
    "id": "q152",
@@ -2083,7 +2174,8 @@
     "nada"
    ],
    "ko": "뭐 좀 먹을래? — 아니, 아무것도 먹고 싶지 않아.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "algo(무언가)의 부정은 nada(아무것도)."
   },
   {
    "id": "q153",
@@ -2097,7 +2189,8 @@
     ]
    ],
    "ko": "이사벨은 항상 일요일마다 산에 오른다. 하지만 나는 절대 산에 오르지 않는다.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "siempre(항상)의 반대는 nunca(절대 ~않다)."
   },
   {
    "id": "q154",
@@ -2108,8 +2201,9 @@
     "tampoco"
    ],
    "ko": "남학생들은 스페인어를 전혀 공부하지 않는다. 그리고 여학생들도 그것을 공부하지 않는다.",
-   "note": "부정문에 \"~도 역시 아니다\"는 tampoco (también 아님). 부록 정답지에는 문제가 \"Los alumnos no estudian español.\"로 실려 있음.",
-   "src": "교재"
+   "note": "부록 정답지에는 문제가 \"Los alumnos no estudian español.\"로 실려 있어요.",
+   "src": "교재",
+   "tip": "앞 문장도 부정이라 \"~도 역시 아니다\"는 tampoco."
   },
   {
    "id": "q155",
@@ -2121,7 +2215,8 @@
     "ni"
    ],
    "ko": "교수님은 어떤 분이니? — 친절하지도, 키가 크지도, 잘생기지도 않았어.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "\"A도 B도 아니다\"는 ni A ni B."
   },
   {
    "id": "q156",
@@ -2132,7 +2227,8 @@
     "sin"
    ],
    "ko": "음악 들으면서 공부하니? — 아니. 음악 없이 공부해.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "con(~와 함께)의 반대는 sin(~없이). ella는 la música를 가리킨다."
   },
   {
    "id": "q157",
@@ -2146,7 +2242,8 @@
     ]
    ],
    "inst": "다음 문장을 스페인어로 작문하시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "\"몇 시에 오는지\"라는 정보를 아는 것은 saber. \"몇 시에\"는 a qué hora."
   },
   {
    "id": "q158",
@@ -2156,7 +2253,8 @@
     "ti"
    ],
    "src": "예상",
-   "inst": "대답에 알맞은 말을 쓰시오."
+   "inst": "대답에 알맞은 말을 쓰시오.",
+   "tip": "질문의 \"나(mí)\"에 답하는 말이라 \"너\", 전치사 para 뒤에서는 ti."
   },
   {
    "id": "q159",
@@ -2166,7 +2264,8 @@
     "mío"
    ],
    "src": "예상",
-   "inst": "대답에 알맞은 소유사를 쓰시오."
+   "inst": "대답에 알맞은 소유사를 쓰시오.",
+   "tip": "질문의 tuyo(네 것)에 답하는 말이라 mío(내 것). el libro가 남성 단수라 mío."
   },
   {
    "id": "q160",
@@ -2177,9 +2276,9 @@
     "mí"
    ],
    "ko": "왜 그녀를 초대하지 않을 거야? — 그녀는 나를 좋아하지 않는 것 같아.",
-   "note": "me를 강조하는 a mí. 소유형용사 mi와 구별해 강세를 찍는다.",
    "inst": "빈칸에 알맞은 전치격 인칭대명사 및 직·간접 목적격 대명사를 쓰시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "me를 강조하는 말은 a mí. 전치사 뒤에서는 yo가 아니라 mí를 쓴다."
   },
   {
    "id": "q161",
@@ -2193,7 +2292,8 @@
     ]
    ],
    "inst": "다음 문장을 스페인어로 작문하시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "\"나와 함께\"는 conmigo. quién은 단수라 quiere, 뒤의 viajar는 원형."
   },
   {
    "id": "q162",
@@ -2209,7 +2309,8 @@
     ]
    ],
    "inst": "다음 문장을 스페인어로 작문하시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "\"너에 대해서\"는 de ti, \"너를 좋아한다\"는 te quiere."
   },
   {
    "id": "q163",
@@ -2222,7 +2323,8 @@
     ]
    ],
    "inst": "다음 문장을 스페인어로 작문하시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "doler는 gustar처럼 쓴다: A + 사람 + le + duele + 아픈 곳. la mano가 단수라 duele."
   },
   {
    "id": "q164",
@@ -2236,7 +2338,8 @@
     ]
    ],
    "inst": "다음 문장을 스페인어로 작문하시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "gustar + 원형이면 항상 단수 gusta. 자는 것은 dormir."
   },
   {
    "id": "q165",
@@ -2249,7 +2352,8 @@
     ]
    ],
    "src": "예상",
-   "inst": "gustar를 사용해 다시 쓰시오."
+   "inst": "gustar를 사용해 다시 쓰시오.",
+   "tip": "gustar는 좋아하는 것이 주어. la comida picante가 단수라 me gusta."
   },
   {
    "id": "q166",
@@ -2265,9 +2369,10 @@
      "Voy a ver a María sobre las cinco de la tarde."
     ]
    ],
-   "note": "교재 정답은 \"a las cinco\"(쯤 생략). \"~시쯤에\"를 살리면 a eso de (= sobre), p.111. 사람 목적어 앞 a.",
+   "note": "교재 정답은 \"쯤\"을 빼고 a las cinco로 썼어요. \"쯤\"을 살리면 a eso de las cinco예요.",
    "inst": "다음 문장을 스페인어로 작문하시오.",
-   "src": "교재"
+   "src": "교재",
+   "tip": "\"~할 것이다\"는 ir a + 원형: voy a ver. 사람 목적어 앞에 a: a María."
   },
   {
    "id": "q167",
@@ -2281,7 +2386,8 @@
     ]
    ],
    "src": "예상",
-   "note": "25-1 후기에 tener ganas de가 나왔다고 적혀 있어요."
+   "note": "25-1 후기에 tener ganas de가 나왔다고 적혀 있어요.",
+   "tip": "\"~하고 싶다\"는 tener ganas de + 원형. 나는 → tengo ganas de tomar."
   },
   {
    "id": "q168",
